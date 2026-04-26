@@ -1,4 +1,6 @@
-# Lesson #1: 部長にお礼を言ったら (Buchoo ni orei o ittara)
+# Lesson #1: <br/> 部長にお礼を言ったら 
+<br/> 
+Buchoo ni orei o ittara  
 
 ## Communicating a Sense of Gratitude
 

@@ -1,4 +1,7 @@
-# Lesson 8: よろしければ、私が致しましょうか (Yoroshikereba, watashi ga itashimashoo ka)
+# Lesson 8: <br/> 
+よろしければ、私が致しましょうか 
+<br/>  
+Yoroshikereba, watashi ga itashimashoo ka  
 
 ## Offering Help Politely
 

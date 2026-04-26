@@ -1,4 +1,6 @@
-# Lesson #4: それではまず、行きかたについてご説明します (Sore dewa mazu, iki-kata ni tsuite goseetsumee shimasu)
+# Lesson #4: 
+<br/> それではまず、行きかたについてご説明します
+<br/> Sore dewa mazu, iki-kata ni tsuite goseetsumee shimasu)
 
 ## Offering Explanations Using Photos and Other Materials
 

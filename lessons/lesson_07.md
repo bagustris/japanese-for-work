@@ -1,4 +1,7 @@
-# Lesson 7: 今日は遅れてしまい、申し訳ありませんでした (Kyoo wa okurete shimai, mooshiwake arimasen deshita)
+# Lesson 7: <br/>  
+今日は遅れてしまい、申し訳ありませんでした 
+<br/>  
+Kyoo wa okurete shimai, mooshiwake arimasen deshita  
 
 ## Apologizing for Being Late
 

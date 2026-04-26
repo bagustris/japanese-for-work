@@ -1,4 +1,6 @@
-# Lesson 9: 私の席はどこか、教えていただけませんか (Watashi no seki wa doko ka, oshiete itadakemasen ka)
+# Lesson 9: <br/>  
+私の席はどこか、教えていただけませんか  
+<br/> Watashi no seki wa doko ka, oshiete itadakemasen ka  
 
 ## Asking for Information Politely
 

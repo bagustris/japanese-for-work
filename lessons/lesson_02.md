@@ -1,4 +1,7 @@
-# Lesson #2: すみませんが、もう一度言っていただけますか (Sumimasen ga, moo ichido itte itadakemasu ka)
+# Lesson #2: <br/>
+すみませんが、もう一度言っていただけますか
+<br/> 
+Sumimasen ga, moo ichido itte itadakemasu ka)
 
 ## Asking Someone Politely to Repeat Something
 

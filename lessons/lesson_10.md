@@ -1,4 +1,6 @@
-# Lesson 10: それなら、これを見るといいですよ (Sore nara, kore o miru to ii desu yo)
+# Lesson 10: <br/>  
+それなら、これを見るといいですよ 
+<br/> Sore nara, kore o miru to ii desu yo  
 
 ## Giving Advice and Offering Support
 

@@ -1,4 +1,6 @@
-# Lesson 6: お先に失礼してもよろしいでしょうか (Osaki ni shitsurei shite mo yoroshii deshoo ka)
+# Lesson 6: 
+お先に失礼してもよろしいでしょうか 
+<br/>  Osaki ni shitsurei shite mo yoroshii deshoo ka  
 
 ## Asking Permission to Leave Early
 

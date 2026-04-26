@@ -1,4 +1,7 @@
-# Lesson #3: 私のおすすめは、墨田区の水族館です (Watashi no osusume wa, Sumida-ku no suizokukan desu)
+# Lesson #3: 
+私のおすすめは、墨田区の水族館です 
+<br/> 
+Watashi no osusume wa, Sumida-ku no suizokukan desu  
 
 ## Expressing an Opinion Concisely
 

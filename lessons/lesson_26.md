@@ -15,6 +15,14 @@ You're a mechanic at an auto repair shop. Your koohai has just been reprimanded 
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit26_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit26_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Full Script & Explanation
 
 ### The Reprimand

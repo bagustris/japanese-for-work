@@ -14,6 +14,14 @@ You work as a guard at a construction site. Two trucks will be arriving shortly.
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit34_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit34_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Dialogue
 
 ### Scene 1: Getting Instructions

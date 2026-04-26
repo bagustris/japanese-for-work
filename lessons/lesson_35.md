@@ -15,6 +15,14 @@ You're working at a wholesale store dealing in food products. A buyer from a sup
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit35_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit35_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Full Script & Explanation
 
 ### Opening

@@ -15,6 +15,14 @@ You're working at a construction site. During lunch break, your colleague Wada s
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit29_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit29_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Full Script & Explanation
 
 ### Wada Feeling Unwell

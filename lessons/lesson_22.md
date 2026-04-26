@@ -15,6 +15,14 @@ You are in a meeting with your department. The discussion about the next project
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit22_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit22_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Full Script & Explanation
 
 ### Agreeing on the Project Target

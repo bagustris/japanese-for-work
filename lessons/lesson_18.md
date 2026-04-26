@@ -15,6 +15,14 @@ You work at a care facility or hospital, and a family member is visiting their e
 
 ---
 
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit18_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit18_b.pdf">View conversation transcript PDF</a>
+</iframe>
+
+---
+
 ## Full Script & Explanation
 
 ### Scene 1: Asking About Visiting Hours

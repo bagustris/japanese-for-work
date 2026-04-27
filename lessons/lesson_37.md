@@ -1,8 +1,8 @@
-# Lesson #37: その場では判断できかねる (Sono ba dewa handan dekikaneru)
+# Lesson #37: Explaining that you can't make a decision on the spot
 
-## Explaining that you can't make a decision on the spot
+## この件は、いったん持ち帰らせていただけますでしょうか (kono ken wa, ittan mochikaerase te itadakemasu deshoo ka)  
 
-**English Title:** Explaining that you can't make a decision on the spot
+**English:** Could I take this matter back with me for now? 
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit37.mp3)

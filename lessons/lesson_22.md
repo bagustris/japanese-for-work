@@ -1,8 +1,8 @@
-# Lesson #22: あの、すみません。私からひとつよろしいでしょうか。 (Ano, sumimasen. Watashi kara hitotsu yoroshii deshō ka.)
+# Lesson #22: Identifying your chance to speak at a meeting
 
-## Identifying your chance to speak at a meeting
+## あの、すみません。私からひとつよろしいでしょうか。 (Ano, sumimasen. Watashi kara hitotsu yoroshii deshō ka.)
 
-**English Title:** Identifying your chance to speak at a meeting
+**English:** Identifying your chance to speak at a meeting
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit22.mp3)

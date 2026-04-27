@@ -1,11 +1,8 @@
-# Lesson #3: 
-私のおすすめは、墨田区の水族館です 
-<br/> 
-Watashi no osusume wa, Sumida-ku no suizokukan desu  
+# Lesson #3: Expressing an Opinion Concisely
 
-## Expressing an Opinion Concisely
+## 私のおすすめは、墨田区の水族館です (Watashi no osusume wa, Sumida-ku no suizokukan desu)
 
-**English Title:** I recommend the aquarium in Sumida.
+**English:** I recommend the aquarium in Sumida.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit03.mp3)

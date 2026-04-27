@@ -1,8 +1,8 @@
-# Lesson 19: お時間を頂いてしまい、申し訳ありません (Ojikan o Itadaite Shimai, Mōshiwake Arimasen)
+# Lesson #19: Apologizing for Taking Someone's Time
 
-## Apologizing for Taking Someone's Time
+## お時間を頂いてしまい、申し訳ありません (Ojikan o Itadaite Shimai, Mōshiwake Arimasen)
 
-**English Title:** Dealing with ambiguous complaints
+**English:** Dealing with ambiguous complaints
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit19.mp3)

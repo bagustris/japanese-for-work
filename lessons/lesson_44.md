@@ -1,8 +1,8 @@
-# Lesson #44: ご相談があります (Gosoodan ga arimasu)
+# Lesson #44: Making a polite request to a superior
 
-## Making a polite request to a superior
+## ご相談があります。今お時間よろしいでしょうか。 (Gosoodan ga arimasu. Ima ojikan yoroshii deshoo ka.)  
 
-**English Title:** Making a polite request to a superior
+**English:** I'd like to talk with you about something. Do you have a minute?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit44.mp3)

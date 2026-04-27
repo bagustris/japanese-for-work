@@ -1,10 +1,8 @@
-# Lesson 9: <br/>  
-私の席はどこか、教えていただけませんか  
-<br/> Watashi no seki wa doko ka, oshiete itadakemasen ka  
+# Lesson #9: Asking for Information Politely
 
-## Asking for Information Politely
+## 私の席はどこか、教えていただけませんか (Watashi no seki wa doko ka, oshiete itadakemasen ka)
 
-**English Title:** Could you please show me my seat?
+**English:** Could you please show me my seat?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit09.mp3)

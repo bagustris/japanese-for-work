@@ -1,10 +1,8 @@
-# Lesson 10: <br/>  
-それなら、これを見るといいですよ 
-<br/> Sore nara, kore o miru to ii desu yo  
+# Lesson #10: Giving Advice and Offering Support
 
-## Giving Advice and Offering Support
+## それなら、これを見るといいですよ (Sore nara, kore o miru to ii desu yo)
 
-**English Title:** In that case, look at this.
+**English:** In that case, look at this.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit10.mp3)

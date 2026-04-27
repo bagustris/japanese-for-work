@@ -1,8 +1,8 @@
-# Lesson #42: 図面に不備があり (Zumen ni fubi ga ari)
+# Lesson #42: Fielding an urgent request on the phone
 
-## Fielding an urgent request on the phone
+## 図面に不備があり、申し訳ありません。大至急、確認いたします。(zumen ni fubi ga ari, mooshiwake arimasen. daishikyuu, kakunin itashimasu.) 
 
-**English Title:** Fielding an urgent request on the phone
+**English:** I'm sorry for the error in the blueprints. I'll check right now!
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit42.mp3)

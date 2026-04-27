@@ -1,8 +1,8 @@
-# Lesson #27: ご無理を言って申し訳ありませんが (Gomuri o itte mōshiwake arimasen ga)
+# Lesson #27: Asking others for favors
 
-## Asking others for favors
+## ご無理を言って申し訳ありませんが (Gomuri o itte mōshiwake arimasen ga)
 
-**English Title:** Asking others for favors
+**English:** I'm sorry to ask, but could you do me a favor?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit27.mp3)

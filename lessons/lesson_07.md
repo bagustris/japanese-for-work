@@ -1,11 +1,8 @@
-# Lesson 7: <br/>  
-今日は遅れてしまい、申し訳ありませんでした 
-<br/>  
-Kyoo wa okurete shimai, mooshiwake arimasen deshita  
+# Lesson #7: Apologizing for Being Late
 
-## Apologizing for Being Late
+## 今日は遅れてしまい、申し訳ありませんでした (Kyoo wa okurete shimai, mooshiwake arimasen deshita)
 
-**English Title:** I'm terribly sorry for being late.
+**English:** I'm terribly sorry for being late.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit07.mp3)

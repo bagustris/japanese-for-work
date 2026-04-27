@@ -1,8 +1,8 @@
-# Lesson #39: 人員の調整 (Jinin no choosei)
+# Lesson #39: Explaining the need for a staffing adjustment  
 
-## Explaining the need for a staffing adjustment
+## 田中さんが体調不良のため、シフトの調整をお願いできませんか。 (Tanaka-san ga taichoo furyoo no tame, shifuto no choosei o onegai dekimasen ka.)  
 
-**English Title:** Explaining the need for a staffing adjustment
+**English Title:** Could you please adjust the shift schedule because Tanaka-san is not feeling well?  
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit39.mp3)

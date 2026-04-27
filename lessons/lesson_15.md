@@ -1,8 +1,8 @@
-# Lesson 15: コストを下げるために、ここの部品を変えました (Kosuto o Sageru Tame ni, Koko no Buhin o Kaemashita)
+# Lesson #15: Explaining Reasons for Changes
 
-## Explaining Reasons for Changes
+## コストを下げるために、ここの部品を変えました (Kosuto o Sageru Tame ni, Koko no Buhin o Kaemashita)
 
-**English Title:** Offering logical explanations for modifications
+**English:** Offering logical explanations for modifications
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit15.mp3)

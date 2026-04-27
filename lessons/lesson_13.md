@@ -1,8 +1,8 @@
-# Lesson 13: 申し訳ありません。和田は他の電話に出ております (Mōshiwake Arimasen. Wada wa Hoka no Denwa ni Dete Orimasu)
+# Lesson #13: Phone Etiquette When Someone is Unavailable
 
-## Phone Etiquette When Someone is Unavailable
+## 申し訳ありません。和田は他の電話に出ております (Mōshiwake Arimasen. Wada wa Hoka no Denwa ni Dete Orimasu)
 
-**English Title:** Answering phone calls for others
+**English:** Answering phone calls for others
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit13.mp3)

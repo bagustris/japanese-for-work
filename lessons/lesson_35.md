@@ -1,8 +1,8 @@
-# Lesson #35: かわいいと言いますと (Kawaii to iimasu to)
+# Lesson #35: Asking for further information  
 
-## Asking for further information
+## かわいいと言いますと、例えばどんな感じでしょうか (Kawaii to iimasu to, tatoeba donna kanji deshoo ka)
 
-**English Title:** Asking for further information
+**English:** When you say cute, what kind of things are you looking for, specifically?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit35.mp3)

@@ -1,8 +1,8 @@
-# Lesson 17: よければ、いつでも相談に乗りますよ (Yokereba, Itsudemo Sōdan ni Norimasu yo)
+# Lesson #17: Offering Support to Subordinates
 
-## Offering Support to Subordinates
+## よければ、いつでも相談に乗りますよ (Yokereba, Itsudemo Sōdan ni Norimasu yo)
 
-**English Title:** Supporting a troubled subordinate
+**English:** Supporting a troubled subordinate
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit17.mp3)

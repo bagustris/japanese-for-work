@@ -1,8 +1,8 @@
-# Lesson #45: すみません、分かりませんでした (Sumimasen, wakarimasen deshita)
+# Lesson #45: Asking someone to repeat and clarify　　
+## すみません、分かりませんでした。別の言い方で説明してもらえますか。
+ (Sumimasen, wakarimasen deshita. Betsu no iikata de setsumei shite moraemasu ka.)
 
-## Asking someone to repeat and clarify
-
-**English Title:** Asking someone to repeat and clarify
+**English:** I'm sorry, I didn't understand. Could you explain another way?  
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit45.mp3)

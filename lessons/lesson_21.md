@@ -1,8 +1,8 @@
-# Lesson #21: 本社からのお願いです。ぜひご協力いただけませんか。 (Honsha kara no onegai desu. Zehi gokyōryoku itadakemasen ka.)
+# Lesson #21: Asking a shop manager to follow orders from head office
 
-## Asking a shop manager to follow orders from head office
+## 本社からのお願いです。ぜひご協力いただけませんか。 (Honsha kara no onegai desu. Zehi gokyōryoku itadakemasen ka.)
 
-**English Title:** Asking a shop manager to follow orders from head office
+**English:** Asking a shop manager to follow orders from head office
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit21.mp3)

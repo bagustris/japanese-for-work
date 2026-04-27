@@ -1,8 +1,8 @@
-# Lesson #23: 行き違いがあったようです。すぐに対応いたします。 (Ikichigai ga atta yō desu. Sugu ni taiō itashimasu.)
+# Lesson #23: Explaining when there's been a misunderstanding
 
-## Explaining when there's been a misunderstanding
+## 行き違いがあったようです。すぐに対応いたします。 (Ikichigai ga atta yō desu. Sugu ni taiō itashimasu.)
 
-**English Title:** Explaining when there's been a misunderstanding
+**English:** Explaining when there's been a misunderstanding
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit23.mp3)

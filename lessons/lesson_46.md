@@ -1,8 +1,9 @@
-# Lesson #46: お客様のお車の場合 (Okyakusama no okuruma no baai)
+# Lesson #46: Recommending additional repairs
 
-## Recommending additional repairs
+## お客様のお車の場合、その修理も必要かと思います。(Okyakusama no okuruma no baai, sono shuuri mo hitsuyoo ka to omoimasu.)
 
-**English Title:** Recommending additional repairs
+
+**English:** In the case of your car, I think that repair is also necessary.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit46.mp3)

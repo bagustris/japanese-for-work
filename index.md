@@ -108,7 +108,7 @@ Official website: https://www3.nhk.or.jp/nhkworld/en/tv/easyjapaneseforwork/
 
 ## License
 
-This is an educational resource compiled from publicly available NHK content for learning purposes.
+This is an educational resource compiled from publicly available NHK content for learning purposes. Copyright belongs to NHK WORLD-JAPAN. This repository is intended for non-commercial use only.  
 
 ## Contributing
 

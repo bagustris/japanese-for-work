@@ -1,8 +1,8 @@
-# Lesson 20: 場合によっては間に合わないこともあります (Baai ni Yotte wa Maniawanai Koto mo Arimasu)
+# Lesson #20: Managing Expectations
 
-## Managing Expectations
+## 場合によっては間に合わないこともあります (Baai ni Yotte wa Maniawanai Koto mo Arimasu)
 
-**English Title:** Telling passengers in a hurry that they may be late
+**English:** Telling passengers in a hurry that they may be late
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit20.mp3)

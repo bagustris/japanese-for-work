@@ -1,13 +1,20 @@
-# Lesson #47: では、手短に申し上げます (Dewa, temijika ni mooshiagemasu)
+# Lesson #47: Business Japanese Review Special: Part 1
 
-## Business Japanese Review Special: Part 1
+## 1. では、手短に申し上げます (Dewa, temijika ni mooshiagemasu)
+## 2. もう一度きちんと確認しましょうか。大事な話を聞くときは、メモを取るといいですよ。(Moo ichido kichinto kakunin shimashoo ka. Daiji na hanashi o kiku toki wa, memo o toru to ii desu yo.)  
 
-**English Title:** Business Japanese Review Special: Part 1
+**English:** (1) OK, I'll be brief. (2) Let's check again. It's a good idea to take notes at times like this.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit47.mp3)
 
 ---
+
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit47_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit47_b.pdf">View conversation transcript PDF</a>
+</iframe>
 
 ## Overview
 

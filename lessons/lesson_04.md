@@ -1,10 +1,8 @@
-# Lesson #4: 
-<br/> それではまず、行きかたについてご説明します
-<br/> Sore dewa mazu, iki-kata ni tsuite goseetsumee shimasu)
+# Lesson #4: Offering Explanations Using Photos and Other Materials
 
-## Offering Explanations Using Photos and Other Materials
+## それではまず、行きかたについてご説明します (Sore dewa mazu, iki-kata ni tsuite goseetsumee shimasu)
 
-**English Title:** First, I'll explain how to get there.
+**English:** First, I'll explain how to get there.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit04.mp3)

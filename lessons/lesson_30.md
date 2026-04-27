@@ -1,6 +1,6 @@
-# Lesson #30: 今はちょっと手が離せません (Ima wa chotto te ga hanaسemasen)
+# Lesson #30: Turning down a request for support politely
 
-## Turning down a request for support politely
+## 今はちょっと手が離せません (Ima wa chotto te ga hanasemasen)
 
 **English Title:** Turning down a request for support politely
 

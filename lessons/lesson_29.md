@@ -1,8 +1,8 @@
-# Lesson #29: 病院に行くほどではないそうです (Byōin ni iku hodo dewa nai sō desu)
+# Lesson #29: Reporting to a superior that a coworker is ill
 
-## Reporting to a superior that a coworker is ill
+## 病院に行くほどではないそうです (Byōin ni iku hodo dewa nai sō desu)
 
-**English Title:** Reporting to a superior that a coworker is ill
+**English:** He said he wasn't sick enough to need a doctor. 
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit29.mp3)

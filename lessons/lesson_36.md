@@ -1,8 +1,8 @@
-# Lesson #36: できる範囲 (Dekiru hani)
+# Lesson #36: Saying how much you can actually do
 
-## Saying how much you can actually do
+## 全力でやったとしても、その量は終わらないと思います。 (Zenryoku de yatta to shitemo, sono ryoo wa owaranai to omoimasu.)  
 
-**English Title:** Saying how much you can actually do
+**English Title:** Even if I do my best, I don't think that amount will be finished. 
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit36.mp3)

@@ -1,8 +1,8 @@
-# Lesson #33: 今後、清掃のルールを徹底させます (Kongo, seisō no rūru o tettei sasemasu)
+# Lesson #33: Dealing with a complaint from a neighbor
 
-## Dealing with a complaint from a neighbor
+## 今後、清掃のルールを徹底させます (Kongo, seisō no rūru o tettei sasemasu )
 
-**English Title:** Dealing with a complaint from a neighbor
+**English:** I'm sorry we were a nuisance. We'll be extra careful from now on.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit33.mp3)

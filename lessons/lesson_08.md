@@ -1,11 +1,8 @@
-# Lesson 8: <br/> 
-よろしければ、私が致しましょうか 
-<br/>  
-Yoroshikereba, watashi ga itashimashoo ka  
+# Lesson #8: Offering Help Politely
 
-## Offering Help Politely
+## よろしければ、私が致しましょうか (Yoroshikereba, watashi ga itashimashoo ka)
 
-**English Title:** If you don't mind, shall I do that?
+**English:** If you don't mind, shall I do that?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit08.mp3)

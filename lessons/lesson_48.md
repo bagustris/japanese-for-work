@@ -1,13 +1,20 @@
-# Lesson #48: 今日明日中には (Kyoo ashita juu niwa)
+# Lesson #48: Business Japanese Review Special: Part 2
 
-## Business Japanese Review Special: Part 2
+## １．今日明日中には、何らかのお答えをお伝えいたします。 (Kyo ashita juu niwa, nanraka no okotae o otsutae itashimasu.)  
+## ２．スケジュールが調整できないか、すぐに確認して折り返しご連絡いたします。(Sukejuuru ga choosei dekinai ka, sugu ni kakunin shite orikaeshi go-renraku itashimasu.)
 
-**English Title:** Business Japanese Review Special: Part 2
+**English:** (1) I will get back to you within the day or tomorrow. (2) If the schedule cannot be adjusted, I will confirm immediately and get back to you.  
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit48.mp3)
 
 ---
+
+## Conversation Transcript
+
+<iframe src="../conversation/ejfw_skit48_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
+  <a href="../conversation/ejfw_skit48_b.pdf">View conversation transcript PDF</a>
+</iframe>
 
 ## Overview
 

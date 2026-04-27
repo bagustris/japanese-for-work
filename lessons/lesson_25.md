@@ -1,8 +1,8 @@
-# Lesson #25: スキューバダイビングをなさるんですか。始められたきっかけはなんですか。 (Sukyūba daibingu o nasaru n desu ka. Hajimerareta kikkake wa nan desu ka.)
+# Lesson #25: Making small talk with a client
 
-## Making small talk with a client
+## スキューバダイビングをなさるんですか。始められたきっかけはなんですか。 (Sukyūba daibingu o nasaru n desu ka. Hajimerareta kikkake wa nan desu ka.)
 
-**English Title:** Making small talk with a client
+**English:** Making small talk with a client
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit25.mp3)

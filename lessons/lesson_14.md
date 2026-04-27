@@ -1,8 +1,8 @@
-# Lesson 14: あの、実は今、別の仕事を頼まれています (Ano, Jitsu wa Ima, Betsu no Shigoto o Tanomarete Imasu)
+# Lesson #14: Declining Requests When Already Busy
 
-## Declining Requests When Already Busy
+## あの、実は今、別の仕事を頼まれています (Ano, Jitsu wa Ima, Betsu no Shigoto o Tanomarete Imasu)
 
-**English Title:** Responding when you've been asked to do too many things
+**English:** Responding when you've been asked to do too many things
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit14.mp3)

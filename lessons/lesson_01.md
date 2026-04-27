@@ -1,10 +1,8 @@
-# Lesson #1: <br/> 部長にお礼を言ったら 
-<br/> 
-Buchoo ni orei o ittara  
+# Lesson #1: Communicating a Sense of Gratitude
 
-## Communicating a Sense of Gratitude
+## 部長にお礼を言ったら (Buchoo ni orei o ittara)
 
-**English Title:** How about thanking the department head?
+**English:** How about thanking the department head?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit01.mp3)

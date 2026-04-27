@@ -1,8 +1,8 @@
-# Lesson 11: 失礼ですが、お名前はなんとお読みするんですか (Shitsurei Desu ga, Onamae wa Nanto Oyomi-suru n Desu ka)
+# Lesson #11: Asking How to Pronounce Names
 
-## Asking How to Pronounce Names
+## 失礼ですが、お名前はなんとお読みするんですか (Shitsurei Desu ga, Onamae wa Nanto Oyomi-suru n Desu ka)
 
-**English Title:** Asking how to read someone's name politely
+**English:** Asking how to read someone's name politely
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit11.mp3)

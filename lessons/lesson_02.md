@@ -1,11 +1,8 @@
-# Lesson #2: <br/>
-すみませんが、もう一度言っていただけますか
-<br/> 
-Sumimasen ga, moo ichido itte itadakemasu ka)
+# Lesson #2: Asking Someone Politely to Repeat Something
 
-## Asking Someone Politely to Repeat Something
+## すみませんが、もう一度言っていただけますか (Sumimasen ga, moo ichido itte itadakemasu ka)
 
-**English Title:** Would you please repeat that?
+**English:** Would you please repeat that?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit02.mp3)
@@ -308,7 +305,12 @@ From casual to formal:
 
 **言** - say, word  
 Reading: い (i), こと (koto), ゲン (gen)  
-Example: 言語 (gengo - language), 発言 (hatsugen - comment), 言っていただけますか (itte itadakemasu ka - would you please say)
+Example:   
+  - 言う (iu - to say)  
+  - 言葉 (kotoba - word)
+  - 言語 (gengo - language)  
+  - 発言 (hatsugen - comment)  
+  - 言っていただけますか (itte itadakemasu ka - would you please say)  
 
 ---
 

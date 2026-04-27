@@ -1,8 +1,8 @@
-# Lesson #26: 気持ちを切り替えてやってみようよ (Kimochi o kirikaete yatte miyō yo)
+# Lesson #26: Cheering up a junior who is feeling down
 
-## Cheering up a koohai who is feeling down
+## うまくいかないこともあるよ。気持ちを切り替えてやってみようよ。 (Umaku ikanai koto mo aru yo. Kimochi o kirikaete yatte miyō yo.)
 
-**English Title:** Cheering up a koohai who is feeling down
+**English:** There are times when things don't go as planned. Let's try to change our mindset and give it a shot.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit26.mp3)
@@ -11,7 +11,7 @@
 
 ## Role-play Setup
 
-You're a mechanic at an auto repair shop. Your koohai has just been reprimanded by your supervisor for changing the order of car repairs without permission. After the supervisor leaves, you notice your koohai looking dejected and want to cheer him up by sharing your own similar experiences.
+You're a mechanic at an auto repair shop. Your junior (koohai) has just been reprimanded by your supervisor for changing the order of car repairs without permission. After the supervisor leaves, you notice your koohai looking dejected and want to cheer him up by sharing your own similar experiences.
 
 ---
 

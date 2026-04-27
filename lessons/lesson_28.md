@@ -1,8 +1,8 @@
-# Lesson #28: 念のため確認させてください (Nen no tame kakunin sasete kudasai)
+# Lesson #28:  Checking that others have understood instructions
 
-## Checking that others have understood instructions
+## 念のため確認させてください (Nen no tame kakunin sasete kudasai)
 
-**English Title:** Checking that others have understood instructions
+**English:** Just to be sure, could you confirm that you understand the instructions?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit28.mp3)

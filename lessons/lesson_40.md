@@ -1,8 +1,8 @@
-# Lesson #40: お話中すみません (Ohanashi-chuu sumimasen)
+# Lesson #40: Pointing out a senior coworker's mistake
 
-## Pointing out a senior coworker's mistake
+## お話中すみません。一点、確認させていただけませんか。(Ohanashi-chuu sumimasen. I-tten, kakunin-sasete itadakemasen ka.)  
 
-**English Title:** Pointing out a senior coworker's mistake
+**English Title:** I'm sorry to interrupt. Could I confirm one point?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit40.mp3)

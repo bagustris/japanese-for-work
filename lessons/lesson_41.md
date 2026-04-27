@@ -1,8 +1,8 @@
-# Lesson #41: きょうの仕事も大変でしたね (Kyoo no shigoto mo taihen deshita ne)
+# Lesson #41: Offering words of support for a coworker
 
-## Offering words of support for a coworker
+## きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。(Kyoo no shigoto mo taihen deshita ne. Otagai, muri wa shinai yooni ki o tsukemashoo.)  
 
-**English Title:** Offering words of support for a coworker
+**English:** It was a tough day of work, huh? Let's both be careful not to push ourselves too hard.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit41.mp3)

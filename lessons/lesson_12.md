@@ -1,8 +1,8 @@
-# Lesson 12: いま急ぎでお客様の資料をまとめているところなんだ (Ima Isogi de Okyaku-sama no Shiryō o Matomete Iru Tokoro nan da)
+# Lesson #12: Explaining What You're Currently Doing
 
-## Explaining What You're Currently Doing
+## いま急ぎでお客様の資料をまとめているところなんだ (Ima Isogi de Okyaku-sama no Shiryō o Matomete Iru Tokoro nan da)
 
-**English Title:** Asking for clarification when given instructions
+**English:** Asking for clarification when given instructions
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit12.mp3)

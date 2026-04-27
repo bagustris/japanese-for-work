@@ -1,5 +1,6 @@
-# Lesson 34: Asking for instant guidance
-# お時間はとらせません。至急判断をお願いします。
+# Lesson 34: Asking for instant guidance 
+
+# お時間はとらせません。至急判断をお願いします。 (Ojikan wa torasemasen. Shikyuu handan o onegai-shimasu.)  
 
 **English:** I won't take much of your time. I need your guidance right now.
 

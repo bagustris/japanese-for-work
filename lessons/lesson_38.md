@@ -1,8 +1,8 @@
-# Lesson #38: 私がやっておきますね (Watashi ga yatte okimasu ne)
+# Lesson #38: Taking over someone's work without hurting their feelings
 
-## Taking over someone's work without hurting their feelings
+## 納期が迫っていますので、今日のところは私に任せてください。(Nōki ga sematte imasu node, kyō no tokoro wa watashi ni makasete kudasai.)  
 
-**English Title:** Taking over someone's work without hurting their feelings
+**English:** The deadline is approaching, so please leave it to me for today.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit38.mp3)

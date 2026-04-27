@@ -1,8 +1,8 @@
-# Lesson #24: その日はあいにく先約が入っております。 (Sono hi wa ainiku sen'yaku ga haitte orimasu.)
+# Lesson #24: Adjusting a schedule with a client
 
-## Adjusting a schedule with a client
+## その日はあいにく先約が入っております。 (Sono hi wa ainiku sen'yaku ga haitte orimasu.)
 
-**English Title:** Adjusting a schedule with a client
+**English:** Adjusting a schedule with a client
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit24.mp3)

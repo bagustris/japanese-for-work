@@ -1,6 +1,6 @@
-# Lesson #43: 先ほど、何か失礼がございましたでしょうか (Sakihodo, nani ka shitsuree ga gozaimashita deshoo ka)
+# Lesson #43: Determining what is worrying a client  
 
-## Determining what is worrying a client
+## 先ほど、何か失礼がございましたでしょうか (Sakihodo, nani ka shitsuree ga gozaimashita deshoo ka)
 
 **English Title:** Determining what is worrying a client
 

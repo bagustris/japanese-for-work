@@ -1,10 +1,8 @@
-# Lesson 6: 
-お先に失礼してもよろしいでしょうか 
-<br/>  Osaki ni shitsurei shite mo yoroshii deshoo ka  
+# Lesson #6: Asking Permission to Leave Early
 
-## Asking Permission to Leave Early
+## お先に失礼してもよろしいでしょうか (Osaki ni shitsurei shite mo yoroshii deshoo ka)
 
-**English Title:** May I please be excused?
+**English:** May I please be excused?
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit06.mp3)

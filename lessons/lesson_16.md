@@ -1,8 +1,8 @@
-# Lesson 16: そこを何とか、ご検討いただけませんでしょうか (Soko o Nantoka, Gokentō Itadakemasen Deshō ka)
+# Lesson #16: Making Persuasive Requests
 
-## Making Persuasive Requests
+## そこを何とか、ご検討いただけませんでしょうか (Soko o Nantoka, Gokentō Itadakemasen Deshō ka)
 
-**English Title:** Handling difficult negotiations over the phone
+**English:** Handling difficult negotiations over the phone
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit16.mp3)

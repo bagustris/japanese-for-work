@@ -1,11 +1,8 @@
-# Lesson #5: <br/> 
-急ぎの書類はメールで送る、とのことです 
-<br/>  
-Isogi no shorui wa meeru de okuru, to no koto desu  
+# Lesson #5: Relaying Messages
 
-## Relaying Messages
+## 急ぎの書類はメールで送る、とのことです (Isogi no shorui wa meeru de okuru, to no koto desu)
 
-**English Title:** She'll send the urgent documents via email.
+**English:** She'll send the urgent documents via email.
 
 🎧 **Audio:**  
 [Listen to this lesson](../mp3/skit05.mp3)

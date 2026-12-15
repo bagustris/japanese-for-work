@@ -30,8 +30,13 @@
     </nav>
 
     <header class="page-header" role="banner">
+      {% if page.lesson %}
+      <h1 class="project-name">{{ site.title }}</h1>
+      <h2 class="project-tagline">{{ page.title }}</h2>
+      {% else %}
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
+      {% endif %}
       {% if site.github.is_project_page %}
         <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
       {% endif %}
@@ -75,7 +80,7 @@
     </main>
     
     <script src="{{ '/assets/js/audio-embed.js' | relative_url }}"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="{{ '/assets/js/lunr.min.js' | relative_url }}"></script>
     <script>window.SEARCH_INDEX_URL = "{{ '/search.json' | relative_url }}";</script>
     <script src="{{ '/assets/js/search.js' | relative_url }}"></script>
   </body>

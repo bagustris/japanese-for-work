@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 43: Determining what is worrying a client"
+lesson: 43
+---
+
 # Lesson #43: Determining what is worrying a client  
 
 ## 先ほど、何か失礼がございましたでしょうか (Sakihodo, nani ka shitsuree ga gozaimashita deshoo ka)

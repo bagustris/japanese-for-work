@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 3: Expressing an Opinion Concisely"
+lesson: 3
+---
+
 # Lesson #3: Expressing an Opinion Concisely
 
 ## 私のおすすめは、墨田区の水族館です (Watashi no osusume wa, Sumida-ku no suizokukan desu)

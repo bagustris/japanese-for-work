@@ -8,10 +8,26 @@
 {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/audio-style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/nav.css' | relative_url }}">
     {% include head-custom.html %}
   </head>
   <body>
     <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <button id="nav-toggle" class="nav-toggle" aria-controls="sidebar" aria-expanded="false">☰ Lessons</button>
+
+    <nav id="sidebar" class="sidebar" aria-label="Lessons">
+      <a class="sidebar-home" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search lessons…" autocomplete="off" aria-label="Search lessons">
+        <ul id="search-results" class="search-results" hidden></ul>
+      </div>
+      <ol class="lesson-list">
+        {% for l in site.data.lessons %}
+        <li{% if page.lesson == l.num %} class="current"{% endif %}><a href="{{ l.url | relative_url }}"{% if page.lesson == l.num %} aria-current="page"{% endif %}><span class="n">{{ l.num }}</span> {{ l.title }}</a></li>
+        {% endfor %}
+      </ol>
+    </nav>
 
     <header class="page-header" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
@@ -28,6 +44,28 @@
     <main id="content" class="main-content" role="main">
       {{ content }}
 
+      {% if page.lesson %}
+        {% assign lessons = site.data.lessons %}
+        {% assign idx = -1 %}
+        {% for l in lessons %}
+          {% if l.num == page.lesson %}
+            {% assign idx = forloop.index0 %}
+          {% endif %}
+        {% endfor %}
+        {% assign prev_idx = idx | minus: 1 %}
+        {% assign next_idx = idx | plus: 1 %}
+        {% if idx >= 0 %}<nav class="lesson-pager" aria-label="Lesson navigation">
+          {% if idx > 0 %}
+            {% assign p = lessons[prev_idx] %}
+            <a class="prev" href="{{ p.url | relative_url }}" rel="prev"><small>← Previous</small><span>Lesson {{ p.num }}: {{ p.title }}</span></a>
+          {% else %}<span></span>{% endif %}
+          {% if next_idx < lessons.size %}
+            {% assign n = lessons[next_idx] %}
+            <a class="next" href="{{ n.url | relative_url }}" rel="next"><small>Next →</small><span>Lesson {{ n.num }}: {{ n.title }}</span></a>
+          {% endif %}
+        </nav>{% endif %}
+      {% endif %}
+
       <footer class="site-footer">
         {% if site.github.is_project_page %}
           <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a> is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
@@ -37,5 +75,8 @@
     </main>
     
     <script src="{{ '/assets/js/audio-embed.js' | relative_url }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>window.SEARCH_INDEX_URL = "{{ '/search.json' | relative_url }}";</script>
+    <script src="{{ '/assets/js/search.js' | relative_url }}"></script>
   </body>
 </html>

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 46: Recommending additional repairs"
+lesson: 46
+---
+
 # Lesson #46: Recommending additional repairs
 
 ## お客様のお車の場合、その修理も必要かと思います。(Okyakusama no okuruma no baai, sono shuuri mo hitsuyoo ka to omoimasu.)

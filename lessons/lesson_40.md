@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 40: Pointing out a senior coworker's mistake"
+lesson: 40
+---
+
 # Lesson #40: Pointing out a senior coworker's mistake
 
 ## お話中すみません。一点、確認させていただけませんか。(Ohanashi-chuu sumimasen. I-tten, kakunin-sasete itadakemasen ka.)  

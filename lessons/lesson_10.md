@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 10: Giving Advice and Offering Support"
+lesson: 10
+---
+
 # Lesson #10: Giving Advice and Offering Support
 
 ## それなら、これを見るといいですよ (Sore nara, kore o miru to ii desu yo)

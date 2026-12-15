@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 23: Explaining when there's been a misunderstanding"
+lesson: 23
+---
+
 # Lesson #23: Explaining when there's been a misunderstanding
 
 ## 行き違いがあったようです。すぐに対応いたします。 (Ikichigai ga atta yō desu. Sugu ni taiō itashimasu.)

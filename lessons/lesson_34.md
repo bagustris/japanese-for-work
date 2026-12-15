@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 34: Asking for instant guidance"
+lesson: 34
+---
+
 # Lesson 34: Asking for instant guidance 
 
 # お時間はとらせません。至急判断をお願いします。 (Ojikan wa torasemasen. Shikyuu handan o onegai-shimasu.)  

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 30: Turning down a request for support politely"
+lesson: 30
+---
+
 # Lesson #30: Turning down a request for support politely
 
 ## 今はちょっと手が離せません (Ima wa chotto te ga hanasemasen)

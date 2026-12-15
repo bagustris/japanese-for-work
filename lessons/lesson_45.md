@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 45: Asking someone to repeat and clarify"
+lesson: 45
+---
+
 # Lesson #45: Asking someone to repeat and clarify　　
 ## すみません、分かりませんでした。別の言い方で説明してもらえますか。
  (Sumimasen, wakarimasen deshita. Betsu no iikata de setsumei shite moraemasu ka.)

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 19: Apologizing for Taking Someone's Time"
+lesson: 19
+---
+
 # Lesson #19: Apologizing for Taking Someone's Time
 
 ## お時間を頂いてしまい、申し訳ありません (Ojikan o Itadaite Shimai, Mōshiwake Arimasen)

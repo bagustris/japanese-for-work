@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 29: Reporting to a superior that a coworker is ill"
+lesson: 29
+---
+
 # Lesson #29: Reporting to a superior that a coworker is ill
 
 ## 病院に行くほどではないそうです (Byōin ni iku hodo dewa nai sō desu)

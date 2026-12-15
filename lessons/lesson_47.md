@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 47: Business Japanese Review Special: Part 1"
+lesson: 47
+---
+
 # Lesson #47: Business Japanese Review Special: Part 1
 
 ## 1. では、手短に申し上げます (Dewa, temijika ni mooshiagemasu)

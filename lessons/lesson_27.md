@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 27: Asking others for favors"
+lesson: 27
+---
+
 # Lesson #27: Asking others for favors
 
 ## ご無理を言って申し訳ありませんが (Gomuri o itte mōshiwake arimasen ga)

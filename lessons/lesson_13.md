@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 13: Phone Etiquette When Someone is Unavailable"
+lesson: 13
+---
+
 # Lesson #13: Phone Etiquette When Someone is Unavailable
 
 ## 申し訳ありません。和田は他の電話に出ております (Mōshiwake Arimasen. Wada wa Hoka no Denwa ni Dete Orimasu)

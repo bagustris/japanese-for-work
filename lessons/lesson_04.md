@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 4: Offering Explanations Using Photos and Other Materials"
+lesson: 4
+---
+
 # Lesson #4: Offering Explanations Using Photos and Other Materials
 
 ## それではまず、行きかたについてご説明します (Sore dewa mazu, iki-kata ni tsuite goseetsumee shimasu)

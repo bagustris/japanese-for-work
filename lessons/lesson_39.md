@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 39: Explaining the need for a staffing adjustment"
+lesson: 39
+---
+
 # Lesson #39: Explaining the need for a staffing adjustment  
 
 ## 田中さんが体調不良のため、シフトの調整をお願いできませんか。 (Tanaka-san ga taichoo furyoo no tame, shifuto no choosei o onegai dekimasen ka.)  

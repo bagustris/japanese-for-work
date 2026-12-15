@@ -1,0 +1,30 @@
+/* Sidebar */
+.sidebar{position:fixed;top:0;left:0;bottom:0;width:18rem;overflow-y:auto;background:#f8f9fa;border-right:1px solid #e1e4e8;padding:1rem;z-index:100;transform:translateX(-100%);visibility:hidden;transition:transform .2s,visibility 0s .2s;box-sizing:border-box;font-size:.9rem}
+.sidebar.open{transform:none;visibility:visible;transition-delay:0s;box-shadow:2px 0 8px rgba(0,0,0,.2)}
+.sidebar-home{display:block;font-weight:700;margin-bottom:.75rem;color:#159957}
+.lesson-list{list-style:none;margin:0;padding:0}
+.lesson-list li{margin:0}
+.lesson-list a{display:block;padding:.3rem .5rem;border-radius:4px;color:#333;text-decoration:none;line-height:1.3}
+.lesson-list a:hover{background:#e6f4ec}
+.lesson-list li.current a{background:#159957;color:#fff}
+.lesson-list .n{display:inline-block;min-width:1.6em;font-weight:700;opacity:.7}
+.nav-toggle{position:fixed;top:.5rem;left:.5rem;z-index:101;padding:.4rem .7rem;border:1px solid #159957;border-radius:4px;background:#fff;color:#159957;cursor:pointer}
+@media (min-width:1200px){
+  .sidebar{transform:none;visibility:visible;box-shadow:none}
+  .nav-toggle{display:none}
+  .page-header,.main-content{margin-left:18rem}
+}
+/* Search */
+.search-box{position:relative;margin-bottom:.75rem}
+.search-box input{width:100%;box-sizing:border-box;padding:.45rem .6rem;border:1px solid #ccc;border-radius:4px}
+.search-results{list-style:none;margin:.25rem 0 0;padding:0;background:#fff;border:1px solid #ddd;border-radius:4px;max-height:60vh;overflow-y:auto}
+.search-results li a{display:block;padding:.4rem .6rem;color:#333;text-decoration:none;border-bottom:1px solid #eee}
+.search-results li a:hover{background:#e6f4ec}
+.search-results small{display:block;color:#666}
+.search-results .none{padding:.5rem .6rem;color:#666}
+/* Prev / next */
+.lesson-pager{display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 1rem;padding-top:1rem;border-top:1px solid #e1e4e8}
+.lesson-pager a{flex:1 1 0;max-width:48%;padding:.7rem 1rem;border:1px solid #d0d7de;border-radius:6px;text-decoration:none;color:#159957}
+.lesson-pager a:hover{background:#e6f4ec}
+.lesson-pager small{display:block;color:#666}
+.lesson-pager .next{text-align:right;margin-left:auto}

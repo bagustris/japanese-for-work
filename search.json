@@ -1,0 +1,7 @@
+---
+layout: null
+---
+[
+{% assign first = true %}{% for p in site.pages %}{% if p.lesson %}{% unless first %},
+{% endunless %}{% assign first = false %}{"title": {{ p.title | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "content": {{ p.content | markdownify | strip_html | strip_newlines | normalize_whitespace | jsonify }}}{% endif %}{% endfor %}
+]

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 20: Managing Expectations"
+lesson: 20
+---
+
 # Lesson #20: Managing Expectations
 
 ## 場合によっては間に合わないこともあります (Baai ni Yotte wa Maniawanai Koto mo Arimasu)

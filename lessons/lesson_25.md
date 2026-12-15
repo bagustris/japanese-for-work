@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 25: Making small talk with a client"
+lesson: 25
+---
+
 # Lesson #25: Making small talk with a client
 
 ## スキューバダイビングをなさるんですか。始められたきっかけはなんですか。 (Sukyūba daibingu o nasaru n desu ka. Hajimerareta kikkake wa nan desu ka.)

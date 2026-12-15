@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 9: Asking for Information Politely"
+lesson: 9
+---
+
 # Lesson #9: Asking for Information Politely
 
 ## 私の席はどこか、教えていただけませんか (Watashi no seki wa doko ka, oshiete itadakemasen ka)

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 21: Asking a shop manager to follow orders from head office"
+lesson: 21
+---
+
 # Lesson #21: Asking a shop manager to follow orders from head office
 
 ## 本社からのお願いです。ぜひご協力いただけませんか。 (Honsha kara no onegai desu. Zehi gokyōryoku itadakemasen ka.)

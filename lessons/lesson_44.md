@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 44: Making a polite request to a superior"
+lesson: 44
+---
+
 # Lesson #44: Making a polite request to a superior
 
 ## ご相談があります。今お時間よろしいでしょうか。 (Gosoodan ga arimasu. Ima ojikan yoroshii deshoo ka.)  

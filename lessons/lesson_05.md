@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 5: Relaying Messages"
+lesson: 5
+---
+
 # Lesson #5: Relaying Messages
 
 ## 急ぎの書類はメールで送る、とのことです (Isogi no shorui wa meeru de okuru, to no koto desu)

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 38: Taking over someone's work without hurting their feelings"
+lesson: 38
+---
+
 # Lesson #38: Taking over someone's work without hurting their feelings
 
 ## 納期が迫っていますので、今日のところは私に任せてください。(Nōki ga sematte imasu node, kyō no tokoro wa watashi ni makasete kudasai.)  

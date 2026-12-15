@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 41: Offering words of support for a coworker"
+lesson: 41
+---
+
 # Lesson #41: Offering words of support for a coworker
 
 ## きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。(Kyoo no shigoto mo taihen deshita ne. Otagai, muri wa shinai yooni ki o tsukemashoo.)  

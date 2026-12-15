@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 24: Adjusting a schedule with a client"
+lesson: 24
+---
+
 # Lesson #24: Adjusting a schedule with a client
 
 ## その日はあいにく先約が入っております。 (Sono hi wa ainiku sen'yaku ga haitte orimasu.)

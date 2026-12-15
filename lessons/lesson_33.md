@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 33: Dealing with a complaint from a neighbor"
+lesson: 33
+---
+
 # Lesson #33: Dealing with a complaint from a neighbor
 
 ## 今後、清掃のルールを徹底させます (Kongo, seisō no rūru o tettei sasemasu )

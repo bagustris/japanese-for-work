@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 37: Explaining that you can't make a decision on the spot"
+lesson: 37
+---
+
 # Lesson #37: Explaining that you can't make a decision on the spot
 
 ## この件は、いったん持ち帰らせていただけますでしょうか (kono ken wa, ittan mochikaerase te itadakemasu deshoo ka)  

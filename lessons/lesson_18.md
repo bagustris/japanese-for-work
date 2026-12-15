@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 18: Declining Gifts Politely"
+lesson: 18
+---
+
 # Lesson #18: Declining Gifts Politely
 
 ## お気持ちはありがたいのですが、受け取らない決まりになっております (Okimochi wa Arigatai no desu ga, Uketora nai Kimari ni Natte Orimasu)

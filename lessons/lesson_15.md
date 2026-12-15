@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 15: Explaining Reasons for Changes"
+lesson: 15
+---
+
 # Lesson #15: Explaining Reasons for Changes
 
 ## コストを下げるために、ここの部品を変えました (Kosuto o Sageru Tame ni, Koko no Buhin o Kaemashita)

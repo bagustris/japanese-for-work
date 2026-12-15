@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 48: Business Japanese Review Special: Part 2"
+lesson: 48
+---
+
 # Lesson #48: Business Japanese Review Special: Part 2
 
 ## １．今日明日中には、何らかのお答えをお伝えいたします。 (Kyo ashita juu niwa, nanraka no okotae o otsutae itashimasu.)  

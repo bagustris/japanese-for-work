@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 26: Cheering up a junior who is feeling down"
+lesson: 26
+---
+
 # Lesson #26: Cheering up a junior who is feeling down
 
 ## うまくいかないこともあるよ。気持ちを切り替えてやってみようよ。 (Umaku ikanai koto mo aru yo. Kimochi o kirikaete yatte miyō yo.)

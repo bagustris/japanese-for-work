@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 14: Declining Requests When Already Busy"
+lesson: 14
+---
+
 # Lesson #14: Declining Requests When Already Busy
 
 ## あの、実は今、別の仕事を頼まれています (Ano, Jitsu wa Ima, Betsu no Shigoto o Tanomarete Imasu)

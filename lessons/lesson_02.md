@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 2: Asking Someone Politely to Repeat Something"
+lesson: 2
+---
+
 # Lesson #2: Asking Someone Politely to Repeat Something
 
 ## すみませんが、もう一度言っていただけますか (Sumimasen ga, moo ichido itte itadakemasu ka)

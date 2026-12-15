@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 1: Communicating a Sense of Gratitude"
+lesson: 1
+---
+
 # Lesson #1: Communicating a Sense of Gratitude
 
 ## 部長にお礼を言ったら (Buchoo ni orei o ittara)

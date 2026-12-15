@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 17: Offering Support to Subordinates"
+lesson: 17
+---
+
 # Lesson #17: Offering Support to Subordinates
 
 ## よければ、いつでも相談に乗りますよ (Yokereba, Itsudemo Sōdan ni Norimasu yo)

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 28: Checking that others have understood instructions"
+lesson: 28
+---
+
 # Lesson #28:  Checking that others have understood instructions
 
 ## 念のため確認させてください (Nen no tame kakunin sasete kudasai)

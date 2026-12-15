@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 42: Fielding an urgent request on the phone"
+lesson: 42
+---
+
 # Lesson #42: Fielding an urgent request on the phone
 
 ## 図面に不備があり、申し訳ありません。大至急、確認いたします。(zumen ni fubi ga ari, mooshiwake arimasen. daishikyuu, kakunin itashimasu.) 

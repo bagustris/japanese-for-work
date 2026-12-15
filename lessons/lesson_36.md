@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 36: Saying how much you can actually do"
+lesson: 36
+---
+
 # Lesson #36: Saying how much you can actually do
 
 ## 全力でやったとしても、その量は終わらないと思います。 (Zenryoku de yatta to shitemo, sono ryoo wa owaranai to omoimasu.)  

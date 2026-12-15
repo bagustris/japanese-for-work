@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 7: Apologizing for Being Late"
+lesson: 7
+---
+
 # Lesson #7: Apologizing for Being Late
 
 ## 今日は遅れてしまい、申し訳ありませんでした (Kyoo wa okurete shimai, mooshiwake arimasen deshita)

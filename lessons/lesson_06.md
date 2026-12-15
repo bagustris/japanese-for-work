@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 6: Asking Permission to Leave Early"
+lesson: 6
+---
+
 # Lesson #6: Asking Permission to Leave Early
 
 ## お先に失礼してもよろしいでしょうか (Osaki ni shitsurei shite mo yoroshii deshoo ka)

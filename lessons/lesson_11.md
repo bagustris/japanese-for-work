@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 11: Asking How to Pronounce Names"
+lesson: 11
+---
+
 # Lesson #11: Asking How to Pronounce Names
 
 ## 失礼ですが、お名前はなんとお読みするんですか (Shitsurei Desu ga, Onamae wa Nanto Oyomi-suru n Desu ka)

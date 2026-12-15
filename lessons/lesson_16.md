@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 16: Making Persuasive Requests"
+lesson: 16
+---
+
 # Lesson #16: Making Persuasive Requests
 
 ## そこを何とか、ご検討いただけませんでしょうか (Soko o Nantoka, Gokentō Itadakemasen Deshō ka)

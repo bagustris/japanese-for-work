@@ -34,6 +34,12 @@ include:
 
 # Exclude from processing
 exclude:
+  - tools
+  - extracted_content.txt
+  - split_lessons.py
+  - "lessons/*_old.md"
+  - "lessons/*_backup.md"
+  - "lessons/*_new.md"
   - STYLE_NOTES.md
   - README.md
   - Gemfile

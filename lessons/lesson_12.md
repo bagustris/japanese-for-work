@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 12: Explaining What You're Currently Doing"
+lesson: 12
+---
+
 # Lesson #12: Explaining What You're Currently Doing
 
 ## いま急ぎでお客様の資料をまとめているところなんだ (Ima Isogi de Okyaku-sama no Shiryō o Matomete Iru Tokoro nan da)

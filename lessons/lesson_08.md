@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Lesson 8: Offering Help Politely"
+lesson: 8
+---
+
 # Lesson #8: Offering Help Politely
 
 ## よろしければ、私が致しましょうか (Yoroshikereba, watashi ga itashimashoo ka)

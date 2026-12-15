@@ -7,6 +7,11 @@
     var open = sidebar.classList.toggle('open');
     toggle.setAttribute('aria-expanded', open);
   });
+  function closeNav() { sidebar.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }
+  if (sidebar) {
+    sidebar.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) closeNav(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeNav(); });
+  }
   if (!input || typeof lunr === 'undefined') return;
 
   var idx, docs = {}, loading;

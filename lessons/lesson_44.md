@@ -10,14 +10,14 @@ lesson: 44
 
 **English:** I'd like to talk with you about something. Do you have a minute?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit44.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a metalworking company. You want to request a day off next month for your wedding anniversary, but your factory boss has shoulder pain. You help him first, then make your request.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit44.mp3)
 
 ---
 

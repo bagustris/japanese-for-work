@@ -8,16 +8,16 @@ lesson: 40
 
 ## お話中すみません。一点、確認させていただけませんか。(Ohanashi-chuu sumimasen. I-tten, kakunin-sasete itadakemasen ka.)  
 
-**English Title:** I'm sorry to interrupt. Could I confirm one point?
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit40.mp3)
-
----
+**English:** I'm sorry to interrupt. Could I confirm one point?
 
 ## Role-play Setup
 
 You're working in airport operations, going over the daily schedule with your supervisor and a senior coworker. You notice that your senior has made an error regarding the baggage loading positions for flights.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit40.mp3)
 
 ---
 

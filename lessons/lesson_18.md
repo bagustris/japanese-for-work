@@ -10,14 +10,14 @@ lesson: 18
 
 **English:** Explaining rules politely when refusing gifts
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit18.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a care facility or hospital, and a family member is visiting their elderly relative who has just moved in or is being treated there. The family wants to give you a gift (food or other items) to thank the staff for taking care of their family member. However, your facility has a rule against accepting gifts from patients' families. You need to politely decline the gift while making it clear that you appreciate their kind intentions and that the refusal is due to facility policy, not personal preference.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit18.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 24
 
 **English:** Adjusting a schedule with a client
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit24.mp3)
-
----
-
 ## Role-play Setup
 
 You are working at a pizza oven manufacturing company. A client, a pizzeria, calls to request a repair. They want it done on a specific day, but your schedule is full. You need to politely decline and negotiate a new time.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit24.mp3)
 
 ---
 

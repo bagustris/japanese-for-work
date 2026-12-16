@@ -8,16 +8,16 @@ lesson: 33
 
 ## 今後、清掃のルールを徹底させます (Kongo, seisō no rūru o tettei sasemasu )
 
-**English:** I'm sorry we were a nuisance. We'll be extra careful from now on.
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit33.mp3)
-
----
+**English:** We'll be extra careful from now on.
 
 ## Role-play Setup
 
 You work as a carpenter helping to construct homes. After your lunch break, a neighbor approaches with a complaint about litter found near the construction site. Even though you don't believe it's your company's trash, you must handle the complaint professionally and take steps to prevent future issues.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit33.mp3)
 
 ---
 

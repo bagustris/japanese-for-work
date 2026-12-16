@@ -10,14 +10,14 @@ lesson: 19
 
 **English:** Dealing with ambiguous complaints
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit19.mp3)
-
----
-
 ## Role-play Setup
 
 You are a server/waitress at a restaurant. Two customers have been waiting for their food for quite a while, and they're starting to get impatient. One customer makes a vague complaint about the wait without directly demanding anything. You need to handle the situation professionally - acknowledge the wait, apologize sincerely, explain the situation without making excuses, and provide realistic expectations about when the food will arrive.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit19.mp3)
 
 ---
 

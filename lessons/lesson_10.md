@@ -10,17 +10,17 @@ lesson: 10
 
 **English:** In that case, look at this.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit10.mp3)
-
----
-
 ### Role-play Setup
 **Scene:** A new employee needs to deliver documents to a colleague (Saito-san) but doesn't know where to find them. A helpful coworker provides advice on how to locate the person using the office seating chart and suggests who to ask for additional information.
 
 **Characters:**
 - **New Employee**: Person who needs to deliver documents and find contact information
 - **Helpful Colleague**: Experienced employee who provides guidance and advice
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit10.mp3)
 
 ---
 

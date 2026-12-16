@@ -8,16 +8,16 @@ lesson: 39
 
 ## 田中さんが体調不良のため、シフトの調整をお願いできませんか。 (Tanaka-san ga taichoo furyoo no tame, shifuto no choosei o onegai dekimasen ka.)  
 
-**English Title:** Could you please adjust the shift schedule because Tanaka-san is not feeling well?  
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit39.mp3)
-
----
+**English:** Could you please adjust the shift schedule because Tanaka-san is not feeling well?  
 
 ## Role-play Setup
 
 You're working at a care facility for the elderly. At a meeting, your supervisor asks you to take next Friday off because there are too many staff scheduled for that day.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit39.mp3)
 
 ---
 

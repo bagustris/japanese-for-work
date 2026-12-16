@@ -10,14 +10,14 @@ lesson: 21
 
 **English:** Asking a shop manager to follow orders from head office
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit21.mp3)
-
----
-
 ## Role-play Setup
 
 You are working at the head office. You are visiting a franchise store to explain a new campaign. The manager is wary about the extra workload. You need to ask for their cooperation politely but firmly.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit21.mp3)
 
 ---
 

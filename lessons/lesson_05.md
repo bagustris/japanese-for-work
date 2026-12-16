@@ -10,14 +10,14 @@ lesson: 5
 
 **English:** She'll send the urgent documents via email.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit05.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company. Your department head (部長) has just returned to the office. Your coworker Itoo-san left early because she felt ill. The department head had asked Itoo-san to prepare some urgent documents. You need to relay Itoo-san's message about how she will handle the documents.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit05.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 28
 
 **English:** Just to be sure, could you confirm that you understand the instructions?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit28.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a cleaning company. During the morning meeting, the chief gives instructions about ordering disinfectant supplies. A new employee joined just two weeks ago, and your superior asks you to double-check that he understood the instructions correctly.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit28.mp3)
 
 ---
 

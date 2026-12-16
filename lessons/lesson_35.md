@@ -10,14 +10,14 @@ lesson: 35
 
 **English:** When you say cute, what kind of things are you looking for, specifically?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit35.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a wholesale store dealing in food products. A buyer from a supermarket calls you, saying they want to place an order. However, you don't know what the buyer is requesting.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit35.mp3)
 
 ---
 

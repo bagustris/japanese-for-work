@@ -10,14 +10,14 @@ lesson: 45
 
 **English:** I'm sorry, I didn't understand. Could you explain another way?  
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit45.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a metalworking company. In a meeting, your factory manager uses many difficult business terms. You don't understand them, so you need to ask for clarification.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit45.mp3)
 
 ---
 

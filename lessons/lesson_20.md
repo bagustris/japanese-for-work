@@ -10,14 +10,14 @@ lesson: 20
 
 **English:** Telling passengers in a hurry that they may be late
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit20.mp3)
-
----
-
 ## Role-play Setup
 
 You are a taxi driver who has been hired to take a passenger to Tokyo Station. The passenger is in a hurry to catch a specific Shinkansen (bullet train) and is anxious about making it on time. While you normally could make it to Tokyo Station in 30 minutes, traffic conditions are unpredictable and you cannot guarantee arrival time. You need to manage the passenger's expectations honestly while being polite and professional, avoiding making promises you cannot keep.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit20.mp3)
 
 ---
 

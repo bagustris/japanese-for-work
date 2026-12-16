@@ -10,14 +10,14 @@ lesson: 16
 
 **English:** Handling difficult negotiations over the phone
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit16.mp3)
-
----
-
 ## Role-play Setup
 
 You work for a company that has just received an urgent order, but you don't have enough materials to fulfill it. You need to call your supplier and ask them to move up a delivery date significantly - from next month to the end of this month. This is a difficult request that may cause problems for them, so you must be extremely polite, explain your situation clearly, and use persuasive language even when they express reluctance.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit16.mp3)
 
 ---
 

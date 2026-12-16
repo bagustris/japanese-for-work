@@ -10,14 +10,14 @@ lesson: 42
 
 **English:** I'm sorry for the error in the blueprints. I'll check right now!
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit42.mp3)
-
----
-
 ## Role-play Setup
 
 You're working in design at an architecture firm. A foreman calls from a jobsite with an urgent issue—the blueprints are missing measurements for the entrance to a Japanese-style room, and work has stopped.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit42.mp3)
 
 ---
 

@@ -8,16 +8,16 @@ lesson: 43
 
 ## 先ほど、何か失礼がございましたでしょうか (Sakihodo, nani ka shitsuree ga gozaimashita deshoo ka)
 
-**English Title:** Determining what is worrying a client
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit43.mp3)
-
----
+**English:** Was there something rude earlier?
 
 ## Role-play Setup
 
 You're working at a real estate company. A client calls after a property viewing and requests that your superior check the contract before you send it. The client seems worried about something.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit43.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 27
 
 **English:** I'm sorry to ask, but could you do me a favor?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit27.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a farm packaging produce for shipment. Today there are many orders, and it's unclear whether you'll finish packaging before the pickup time. One of your part-time workers is scheduled to leave at her regular time, but you need to ask her to stay late to help finish the work.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit27.mp3)
 
 ---
 

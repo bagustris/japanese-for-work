@@ -10,14 +10,14 @@ lesson: 34
 
 **English:** I won't take much of your time. I need your guidance right now.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit34.mp3)
-
----
-
 ## Role-play Setup
 
 You work as a guard at a construction site. Two trucks will be arriving shortly. You need to ask the foreman which truck should be let in first.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit34.mp3)
 
 ---
 

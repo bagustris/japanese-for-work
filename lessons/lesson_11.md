@@ -10,14 +10,14 @@ lesson: 11
 
 **English:** Asking how to read someone's name politely
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit11.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company and are meeting with clients for the first time. Your supervisor is introducing you to two clients from another company. One client has a name written in kanji that can be read multiple ways. You need to politely ask how to pronounce their name correctly to avoid future misunderstandings.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit11.mp3)
 
 ---
 

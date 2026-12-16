@@ -10,14 +10,14 @@ lesson: 13
 
 **English:** Answering phone calls for others
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit13.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company reception desk and are responsible for answering phone calls. A client from K&L Company calls asking for Wada-san, but he's currently on another call. Then the caller asks for Tanaka-san, who is out of the office. You need to handle the situation professionally using proper phone etiquette and eventually transfer the call when Wada becomes available.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit13.mp3)
 
 ---
 

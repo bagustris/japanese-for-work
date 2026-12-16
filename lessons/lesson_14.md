@@ -10,14 +10,14 @@ lesson: 14
 
 **English:** Responding when you've been asked to do too many things
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit14.mp3)
-
----
-
 ## Role-play Setup
 
 You are working at your desk when a superior approaches and asks you to complete an urgent task by 4 PM. However, another colleague has already asked you to complete a different urgent task by the same deadline. You need to politely explain your situation and ask which task should be prioritized.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit14.mp3)
 
 ---
 

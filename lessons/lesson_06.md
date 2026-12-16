@@ -10,11 +10,6 @@ lesson: 6
 
 **English:** May I please be excused?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit06.mp3)
-
----
-
 ### Role-play Setup
 **Scene:** A company office where employees are finishing their work for the day. One employee (Vuong-san) needs to leave early to attend Japanese language school, but hasn't finished the assigned work. A colleague (Wada-kun) volunteers to help.
 
@@ -22,6 +17,11 @@ lesson: 6
 - **Buchoo (部長)**: Department manager
 - **Wada-kun (和田君)**: A colleague who offers to help
 - **Vuong-san (ブオンさん)**: Employee who needs to leave early
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit06.mp3)
 
 ---
 

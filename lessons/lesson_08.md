@@ -10,17 +10,17 @@ lesson: 8
 
 **English:** If you don't mind, shall I do that?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit08.mp3)
-
----
-
 ### Role-play Setup
 **Scene:** A cleaning service employee is working at a client's home. The elderly client tries to move a heavy item but experiences back pain. The employee politely offers assistance.
 
 **Characters:**
 - **Client (お客様)**: An elderly homeowner who needs help
 - **Cleaner**: Service employee who offers polite assistance
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit08.mp3)
 
 ---
 

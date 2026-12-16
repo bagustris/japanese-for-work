@@ -10,14 +10,14 @@ lesson: 17
 
 **English:** Supporting a troubled subordinate
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit17.mp3)
-
----
-
 ## Role-play Setup
 
 You are a manager or senior colleague who has noticed that a subordinate (Wada-san) seems troubled and stressed about work. Your department head has asked you to check on Wada-san and offer support. You need to approach Wada-san in a way that is helpful but not pushy, making it clear that you're available to help if needed while respecting their autonomy.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit17.mp3)
 
 ---
 

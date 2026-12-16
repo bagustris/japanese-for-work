@@ -10,14 +10,14 @@ lesson: 2
 
 **English:** Would you please repeat that?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit02.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a media company writing articles about restaurants. Your coworker informs you that a curry restaurant in Shibuya postponed its opening. Your supervisor uses many katakana (loanword) terms like "リスケ" (reschedule), "マター" (matter/person in charge), which you don't fully understand. You need to ask for clarification politely.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit02.mp3)
 
 ---
 

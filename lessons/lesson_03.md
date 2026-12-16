@@ -10,14 +10,14 @@ lesson: 3
 
 **English:** I recommend the aquarium in Sumida.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit03.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company and your superior asks you for a recommendation about aquariums in Tokyo. He knows you're knowledgeable about aquariums and wants your opinion for a visitor. You need to give a clear, concise recommendation with reasons.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit03.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 38
 
 **English:** The deadline is approaching, so please leave it to me for today.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit38.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a paper manufacturer. Your coworker is in charge of preparing for today's client visit, but they're not feeling well. You want to take over their work so they can rest.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit38.mp3)
 
 ---
 

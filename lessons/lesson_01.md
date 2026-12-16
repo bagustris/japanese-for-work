@@ -10,14 +10,14 @@ lesson: 1
 
 **English:** How about thanking the department head?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit01.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company and your department head (部長, buchoo) stayed late to help you finish an important task, even though he had plans for his daughter's birthday. A coworker suggests you express your gratitude to him. You need to thank him properly before he leaves for the day.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit01.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 41
 
 **English:** It was a tough day of work, huh? Let's both be careful not to push ourselves too hard.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit41.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a paper products company. Your coworker, Tanaka-san, has been suffering from back pain but continues working because she doesn't want to cause problems for others. Your superior asks you to encourage her to take it easy.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit41.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 15
 
 **English:** Offering logical explanations for modifications
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit15.mp3)
-
----
-
 ## Role-play Setup
 
 You are an engineer or product developer who has completed modifications to a design or prototype. Your superior wants to review the changes and understand what was modified and why. You need to report the completion of your work and explain the rationale behind each change clearly and concisely, showing how the modifications relate to business objectives like cost reduction.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit15.mp3)
 
 ---
 

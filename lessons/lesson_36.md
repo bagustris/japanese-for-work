@@ -8,16 +8,16 @@ lesson: 36
 
 ## 全力でやったとしても、その量は終わらないと思います。 (Zenryoku de yatta to shitemo, sono ryoo wa owaranai to omoimasu.)  
 
-**English Title:** Even if I do my best, I don't think that amount will be finished. 
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit36.mp3)
-
----
+**English:** Even if I do my best, I don't think that amount will be finished. 
 
 ## Role-play Setup
 
 You're working at a shipping company. You've received a shipment of five crates, and your supervisor asks you to carry all of them. But it seems too heavy for you to manage alone.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit36.mp3)
 
 ---
 

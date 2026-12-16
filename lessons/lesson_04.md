@@ -10,14 +10,14 @@ lesson: 4
 
 **English:** First, I'll explain how to get there.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit04.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a travel company. Your supervisor asks you to present information about Lake Inle in Myanmar to a potential client. You need to explain how to get there and what the highlights are, using maps and photos to support your presentation.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit04.mp3)
 
 ---
 

@@ -10,17 +10,17 @@ lesson: 9
 
 **English:** Could you please show me my seat?
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit09.mp3)
-
----
-
 ### Role-play Setup
 **Scene:** A new employee's first day at the office. They need to ask questions about their assigned seat, an upcoming meeting, and contact information, all while using appropriate polite language.
 
 **Characters:**
 - **Irving-san (イルビンさん)**: New employee asking questions
 - **Colleague**: Experienced employee providing information
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit09.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 37
 
 **English:** Could I take this matter back with me for now? 
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit37.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a renovation company. A client is asking you about the cost of repairs for water damage and wants an answer right away. However, you don't have the authority to decide on your own.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit37.mp3)
 
 ---
 

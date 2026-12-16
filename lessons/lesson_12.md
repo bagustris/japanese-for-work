@@ -10,14 +10,14 @@ lesson: 12
 
 **English:** Asking for clarification when given instructions
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit12.mp3)
-
----
-
 ## Role-play Setup
 
 You work at a company and have just returned to the office from an errand. Your supervisor and a coworker are rushing to prepare documents for a client meeting. They ask for your help, and after finishing, they give you instructions about updating the office whiteboard with their schedules. You need to confirm the instructions to make sure you understand correctly.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit12.mp3)
 
 ---
 

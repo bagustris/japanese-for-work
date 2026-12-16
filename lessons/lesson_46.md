@@ -11,14 +11,14 @@ lesson: 46
 
 **English:** In the case of your car, I think that repair is also necessary.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit46.mp3)
-
----
-
 ## Role-play Setup
 
 You're working as an auto mechanic. While inspecting a customer's car for the requested repair, you discover the brake pads are worn and need replacement. You need to recommend this additional repair to the customer.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit46.mp3)
 
 ---
 

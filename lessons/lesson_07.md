@@ -10,17 +10,17 @@ lesson: 7
 
 **English:** I'm terribly sorry for being late.
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit07.mp3)
-
----
-
 ### Role-play Setup
 **Scene:** A cleaning service employee arrives 30 minutes late to a client's home due to a train accident. The employee must complete the cleaning work in less time than originally planned and needs to arrange an additional cleaning session.
 
 **Characters:**
 - **Client (お客様)**: Homeowner who needs cleaning done before guests arrive on Saturday
 - **Cleaner**: Service employee who was delayed by a train accident
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit07.mp3)
 
 ---
 

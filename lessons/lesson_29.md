@@ -10,14 +10,14 @@ lesson: 29
 
 **English:** He said he wasn't sick enough to need a doctor. 
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit29.mp3)
-
----
-
 ## Role-play Setup
 
 You're working at a construction site. During lunch break, your colleague Wada starts feeling unwell with stomach pain. He goes to rest in the restroom. When your supervisor returns and asks about Wada's whereabouts, you need to relay information about his condition accurately.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit29.mp3)
 
 ---
 

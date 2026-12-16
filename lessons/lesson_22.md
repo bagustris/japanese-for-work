@@ -10,14 +10,14 @@ lesson: 22
 
 **English:** Identifying your chance to speak at a meeting
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit22.mp3)
-
----
-
 ## Role-play Setup
 
 You are in a meeting with your department. The discussion about the next project target is wrapping up. However, you have unrelated but urgent news about a bug found in an upcoming release. You need to find the right moment to interject.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit22.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 23
 
 **English:** Explaining when there's been a misunderstanding
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit23.mp3)
-
----
-
 ## Role-play Setup
 
 You are working on a project with a deadline of today at noon. A colleague asks if you're done, but you realize there's been a misunderstanding about which client order you were supposed to fill. You need to apologize and resolve the situation immediately.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit23.mp3)
 
 ---
 

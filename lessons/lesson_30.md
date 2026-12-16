@@ -8,16 +8,16 @@ lesson: 30
 
 ## 今はちょっと手が離せません (Ima wa chotto te ga hanasemasen)
 
-**English Title:** Turning down a request for support politely
-
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit30.mp3)
-
----
+**English:** I'm in the middle of something. I'll help you as soon as I'm done.
 
 ## Role-play Setup
 
 You're working in a restaurant kitchen during a busy shift. Multiple group customers have arrived at once, and everyone is overwhelmed with orders. A colleague asks for your help, but you're in the middle of an important task that can't be interrupted. You need to decline politely while showing you'll help as soon as possible.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit30.mp3)
 
 ---
 

@@ -10,14 +10,14 @@ lesson: 25
 
 **English:** Making small talk with a client
 
-🎧 **Audio:**  
-[Listen to this lesson](../mp3/skit25.mp3)
-
----
-
 ## Role-play Setup
 
 You are in a meeting with a client. The formal part of the discussion is wrapping up, and you move into casual small talk to build rapport. You discover a shared interest in outdoor activities.
+
+---
+
+🎧 **Audio:**  
+[Listen to this lesson](../mp3/skit25.mp3)
 
 ---
 

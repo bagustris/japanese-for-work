@@ -1,0 +1,13 @@
+{"lines":[
+{"speaker":"Neighbor","text":"あのー、すみません。ちょっといいですか。"},
+{"speaker":"Student","text":"はい。"},
+{"speaker":"Neighbor","text":"このペットボトル、お宅が出したごみじゃない？"},
+{"speaker":"Student","text":"どちらに落ちてましたか。"},
+{"speaker":"Neighbor","text":"うちの前の道路よ。最近、うちの周りにぽい捨てが増えたような気もするのよね。"},
+{"speaker":"Student","text":"私たちが出したごみではないと思いますが…。ごみの処理は、十分気をつけておりますので。"},
+{"speaker":"Neighbor","text":"そう？"},
+{"speaker":"Subordinate","text":"すみません。あ、それ、僕が飲み終えたペットボトルです。風で飛ばされてしまったようです。"},
+{"speaker":"Neighbor","text":"ほらね、もう、気をつけてくださいね。"},
+{"speaker":"Student","text":"ご迷惑をおかけして申し訳ありません。今後、清掃のルールを徹底させます。","key":"ご迷惑をおかけして申し訳ありません。今後、清掃のルールを徹底させます。"},
+{"speaker":"Neighbor","text":"じゃ、よろしくお願いします。"}
+]}

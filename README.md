@@ -150,3 +150,19 @@ Found a typo or error? Have suggestions for improvements? Contributions are welc
 ---
 
 Begin your journey: [View All Lessons](index.md) | [Start with Lesson 1](lessons/lesson_01.md)
+
+## Conversation transcripts with word highlighting
+
+Each lesson shows the skit's conversation as text (transcribed from `conversation/*.pdf`, stored in
+`_data/transcripts/skitNN.json`). While the lesson audio plays, the word being spoken is highlighted;
+click a word or line to jump to it.
+
+```bash
+python3 -m venv --without-pip .venv   # or a normal venv; then install tools/requirements.txt
+git clone https://github.com/bagustris/sherox ../sherox
+bash tools/fetch_align_model.sh        # Japanese hiragana CTC model -> work/models/ (git-ignored)
+.venv/bin/python tools/align_words.py  # forced alignment -> _data/dialogue/skitNN.json
+```
+
+Re-run after editing a transcript (`--check` lists stale skits, `--skit 07 --force` redoes one).
+Rendering: `_includes/dialogue.html` + `assets/js/dialogue.js`. Never hand-edit `_data/dialogue/`.

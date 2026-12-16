@@ -1,0 +1,16 @@
+{"lines":[
+{"speaker":"Student","text":"すみません。私の席はどこか、教えていただけませんか。","key":"私の席はどこか、教えていただけませんか。"},
+{"speaker":"Coworker","text":"ああ、こちらです。どうぞ。"},
+{"speaker":"Student","text":"ありがとうございます。"},
+{"speaker":"Coworker","text":"あ、イルビンさん。今日は打ち合わせがあるんですよ。あと15分で始まります。"},
+{"speaker":"Student","text":"わかりました。"},
+{"speaker":"Coworker","text":"このモニターを、あそこの会議室へ運んでもらえませんか。"},
+{"speaker":"Student","text":"どちらの会議室か、教えていただけませんか。"},
+{"speaker":"Coworker","text":"あっ、すみません。会議室Bです。"},
+{"speaker":"Student","text":"わかりました。"},
+{"speaker":"Coworker","text":"イルビンさん、会社のパンフレットを人数分用意してもらえませんか。"},
+{"speaker":"Coworker","text":"そこにあります。"},
+{"speaker":"Student","text":"何人か教えていただけませんか。"},
+{"speaker":"Coworker","text":"全部で６人です。"},
+{"speaker":"Student","text":"わかりました。"}
+]}

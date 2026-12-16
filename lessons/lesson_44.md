@@ -23,9 +23,7 @@ You're working at a metalworking company. You want to request a day off next mon
 
 ## Conversation Transcript
 
-<iframe src="../conversation/ejfw_skit44_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
-  <a href="../conversation/ejfw_skit44_b.pdf">View conversation transcript PDF</a>
-</iframe>
+{% include dialogue.html skit="skit44" pdf="../conversation/ejfw_skit44_b.pdf" %}
 
 ---
 

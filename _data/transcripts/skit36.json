@@ -1,0 +1,15 @@
+{"lines":[
+{"speaker":"Superior","text":"おはようございます。"},
+{"speaker":"Student","text":"おはようございます。"},
+{"speaker":"Superior","text":"じゃあ、今日仕上げる製品の数は、ナインさんは「M」を50個、和田さんは「I」を55個でいいですか。"},
+{"speaker":"Student","text":"はい。"},
+{"speaker":"Superior","text":"（電話）はい、村田です。いつもお世話になっております。はい、あー、その件ですね。"},
+{"speaker":"Coworker","text":"ナインさん、「M」は複雑そうですね。さすがに1日で50個を仕上げるのは無理じゃないですか。"},
+{"speaker":"Student","text":"確かに。"},
+{"speaker":"Superior","text":"（電話）はい、では失礼いたします。じゃあ皆さん、作業に取りかかって。ナインさん、50個ね。"},
+{"speaker":"Student","text":"村田さん、すみません。全力でやったとしても、その量は終わらないと思います。「M」は形が複雑なので。","key":"全力でやったとしても、その量は終わらないと思います。"},
+{"speaker":"Superior","text":"そうですか。じゃあ何個ぐらいならできそうですか。"},
+{"speaker":"Student","text":"40個ならできると思います。"},
+{"speaker":"Superior","text":"じゃあ、今日のところは40個でお願いします。"},
+{"speaker":"Student","text":"はい、分かりました。"}
+]}

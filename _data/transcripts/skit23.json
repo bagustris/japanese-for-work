@@ -1,0 +1,13 @@
+{"lines":[
+{"speaker":"Coworker","text":"ビマさん、EJの仕事はどうなりました？"},
+{"speaker":"Student","text":"今から取り掛かるところです。"},
+{"speaker":"Coworker","text":"えっ、今から？EJですよ？今日のお昼が納品でしたよね。"},
+{"speaker":"Student","text":"そうなんですか？"},
+{"speaker":"Coworker","text":"その指示書をみせてくれますか。これはEJ自動車の仕事ですね。あった、ほら、こっちですよ。EJ工業の仕事ですよ。私もちゃんと確認すればよかったですね。取り急ぎ、先方に説明して来ますね。"},
+{"speaker":"Student","text":"お願いします。"},
+{"speaker":"Superior","text":"ビマさん、EJ工業から催促の電話が来てるけど、終わったよね？"},
+{"speaker":"Student","text":"すみません、実はまだ終わっていません。"},
+{"speaker":"Superior","text":"あれ、お昼過ぎているよ。営業の岩村さんと納期の確認はしなかったの？"},
+{"speaker":"Student","text":"すみません、行き違いがあったようです。すぐに対応いたします。","key":"すみません、行き違いがあったようです。すぐに対応いたします。"},
+{"speaker":"Superior","text":"じゃあ、よろしくね。"}
+]}

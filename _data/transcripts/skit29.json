@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Coworker","text":"うーん、なんか変なんだよね…。"},
+{"speaker":"Student","text":"どうしました？"},
+{"speaker":"Coworker","text":"うーん…。"},
+{"speaker":"Student","text":"どこか痛いんですか。"},
+{"speaker":"Coworker","text":"あぁ、お昼ご飯を食べてから、ちょっとお腹が痛いんだ。"},
+{"speaker":"Student","text":"大丈夫ですか。病院に行きますか。"},
+{"speaker":"Coworker","text":"いや、そこまでじゃないよ。"},
+{"speaker":"Student","text":"じゃあ、何か薬、要りますか。それとも横になりますか。"},
+{"speaker":"Coworker","text":"いや、そんなに大げさにしなくて大丈夫。とりあえずトイレに行ってくる。ちょっと休んだら戻るよ。職長には、心配しないように伝えておいてくれる？"},
+{"speaker":"Student","text":"分かりました。"},
+{"speaker":"Team leader","text":"よーし、そろそろ作業を始めるぞ。あれ、和田君はどうした？"},
+{"speaker":"Student","text":"昼食後から、お腹がいたいとのことでトイレに行きました。"},
+{"speaker":"Team leader","text":"ええ、大丈夫か？和田くんは、どんな感じだった？"},
+{"speaker":"Student","text":"少し様子を見て戻ると言っていました。病院に行くほどではないそうです。","key":"少し様子を見て戻ると言っていました。病院に行くほどではないそうです。"},
+{"speaker":"Team leader","text":"そうか…。じゃあ、ひとまず先に始めるか。"}
+]}

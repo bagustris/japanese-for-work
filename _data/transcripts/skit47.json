@@ -1,0 +1,16 @@
+{"lines":[
+{"speaker":"Superior","text":"じゃあこの件は、今週中に資料の作成をお願いします。"},
+{"speaker":"Student","text":"はい、分かりました。"},
+{"speaker":"Superior","text":"あ、もうこんな時間か。"},
+{"speaker":"Student","text":"あの、すみません。私からひとつよろしいでしょうか。"},
+{"speaker":"Superior","text":"その話は今じゃないとだめですか。もう出ないとアポに遅れそうなんだけどなぁ。"},
+{"speaker":"Student","text":"では、手短に申し上げます。","key":"手短に申し上げます。"},
+{"speaker":"Superior","text":"そう、ではお願いします。"},
+{"speaker":"Superior","text":"ということで、企画書の提出期限は今週いっぱい。決められたフォーマットを使用して、作成してください。独自のテンプレートを使ったものは受け付けません。以上です。"},
+{"speaker":"Student","text":"佐藤さん、部長の説明分かりましたか。"},
+{"speaker":"New employee","text":"えーっと、大体分かったと思います。"},
+{"speaker":"Student","text":"大事な内容なので、念のため確認させてください。"},
+{"speaker":"New employee","text":"はい。企画書は今週中に、独自のテンプレートを使って提出、でしたっけ。"},
+{"speaker":"Student","text":"もう一度きちんと確認しましょうか。大事な話を聞くときは、メモを取るといいですよ。","key":"もう一度きちんと確認しましょうか。大事な話を聞くときは、メモを取るといいですよ。"},
+{"speaker":"New employee","text":"分かりました。気をつけます。"}
+]}

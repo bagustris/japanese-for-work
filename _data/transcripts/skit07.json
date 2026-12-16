@@ -1,0 +1,15 @@
+{"lines":[
+{"speaker":"Client","text":"どう？進んでいますか。"},
+{"speaker":"Student","text":"はい。"},
+{"speaker":"Client","text":"今度の土曜日にお客様が来るんだけど、お願いした場所は全部出来ますか。"},
+{"speaker":"Student","text":"申し訳ありません。時間が足りなくて、難しそうです。"},
+{"speaker":"Client","text":"そう、困ったわね。どうしよう。"},
+{"speaker":"Student","text":"私が会社に電話します。"},
+{"speaker":"Client","text":"そう？じゃあ、あとで連絡してくれる？金曜日で聞いてください。"},
+{"speaker":"Student","text":"わかりました。"},
+{"speaker":"Client","text":"よろしくね。もう時間だから、今日はこれでいいですよ。"},
+{"speaker":"Student","text":"ありがとうございます。"},
+{"speaker":"Student","text":"今日は遅れてしまい、申し訳ありませんでした。","key":"今日は遅れてしまい、申し訳ありませんでした。"},
+{"speaker":"Client","text":"気をつけて帰ってくださいね。"},
+{"speaker":"Student","text":"それでは、失礼します。"}
+]}

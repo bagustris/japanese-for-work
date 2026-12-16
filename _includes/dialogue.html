@@ -1,0 +1,13 @@
+{%- assign d = site.data.dialogue[include.skit] -%}
+{%- if d -%}
+<div class="dialogue" data-skit="{{ include.skit }}">
+{%- for l in d.lines -%}
+<p class="dl{% if l.key %} dl-key{% endif %}"{% if l.start %} data-start="{{ l.start }}"{% endif %}><span class="speaker">{{ l.speaker }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] }}</span>{% else %}{{ c[0] }}{% endif %}{% endfor %}</span></p>
+{%- endfor -%}
+</div>
+{%- else -%}
+<iframe src="{{ include.pdf }}" width="100%" height="520" class="transcript-pdf"></iframe>
+{%- endif -%}
+{%- if include.pdf %}
+<p class="dialogue-pdf"><a href="{{ include.pdf }}">Original transcript (PDF)</a></p>
+{%- endif -%}

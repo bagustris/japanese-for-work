@@ -1,0 +1,19 @@
+{"lines":[
+{"speaker":"Part-time worker","text":"パッケージの袋が少なくなってきたので、取ってきます。"},
+{"speaker":"Full-time worker","text":"今日は発注が多いですね。集荷までにパッケージが終わりますかね。"},
+{"speaker":"Student","text":"そうですね、急がないと。"},
+{"speaker":"Full-time worker","text":"パートの林さんは、今日は何時に帰りますか。"},
+{"speaker":"Student","text":"定時の5時に帰ると思いますよ。"},
+{"speaker":"Full-time worker","text":"でも、林さんに残業をしてもらわないと間に合いませんね。"},
+{"speaker":"Student","text":"そうですね。"},
+{"speaker":"Full-time worker","text":"じゃあ、ワルニーさんからお願いしてもらえますか。"},
+{"speaker":"Student","text":"はい、分かりました。"},
+{"speaker":"Full-time worker","text":"私、ちょっと宅配便の伝票を取ってきます。"},
+{"speaker":"Part-time worker","text":"あと３０分！帰ったらテレビで相撲を見るのが楽しみなんですよ。"},
+{"speaker":"Student","text":"そうなんですか…。でも林さん、ちょっといいですか。"},
+{"speaker":"Part-time worker","text":"何ですか？"},
+{"speaker":"Student","text":"ご無理を言って申し訳ありませんが、残業をお願いできませんか。この量だと、２人だけでは作業が終わりそうにないので…。","key":"ご無理を言って申し訳ありませんが、残業をお願いできませんか。"},
+{"speaker":"Part-time worker","text":"うーん、どれぐらいの時間ですか。"},
+{"speaker":"Student","text":"１時間で終わらせます。"},
+{"speaker":"Part-time worker","text":"分かりました。じゃあ相撲は家に電話して録画してもらうわ。"}
+]}

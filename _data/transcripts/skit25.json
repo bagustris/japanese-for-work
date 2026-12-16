@@ -1,0 +1,16 @@
+{"lines":[
+{"speaker":"Client A","text":"御社は技術力が高いので、ぜひ、長いお付き合いをお願いしたいと思っております。"},
+{"speaker":"Student","text":"こちらこそ、よろしくお願いいたします。"},
+{"speaker":"Client A","text":"すみません、急に呼び出されまして。10分ほどお待ちいただけますか。"},
+{"speaker":"Student","text":"わかりました。"},
+{"speaker":"Client B","text":"あちらでコーヒー、いかがですか。"},
+{"speaker":"Student","text":"はい、ありがとうございます。"},
+{"speaker":"Client B","text":"マルソーさん、休日はどんなところに行かれますか。"},
+{"speaker":"Student","text":"週末はよく湖に行きます。釣りが好きなんです。"},
+{"speaker":"Client B","text":"釣りですか。いいですね。"},
+{"speaker":"Student","text":"和田さんは、何していらっしゃるんですか。"},
+{"speaker":"Client B","text":"私はスキューバダイビングによく行くんです。"},
+{"speaker":"Student","text":"スキューバダイビングをなさるんですか。始められたきっかけはなんですか。","key":"スキューバダイビングをなさるんですか。始められたきっかけはなんですか。"},
+{"speaker":"Client B","text":"妻が学生時代から好きで、私も始めたら楽しくて…。海の中、気持ちいいですよ。"},
+{"speaker":"Student","text":"いいですね。ぜひ私も一度やってみたいです。"}
+]}

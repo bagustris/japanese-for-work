@@ -1,0 +1,12 @@
+{"lines":[
+{"speaker":"Student","text":"お疲れさまでした。"},
+{"speaker":"Buchoo","text":"あれ、伊東くんは？"},
+{"speaker":"Student","text":"部長がお留守の間に、急に具合が悪くなって早退しました。"},
+{"speaker":"Buchoo","text":"伊東くん早退か。大丈夫かな。"},
+{"speaker":"Dooryoo","text":"えっ、伊東さん早退？"},
+{"speaker":"Dooryoo","text":"いやぁ、急ぎの書類を頼んでいたんだけど、やってくれたかな。"},
+{"speaker":"Dooryoo","text":"ユンさん。伊東さん、そのことについて何か言ってなかった？"},
+{"speaker":"Student","text":"はい、急ぎの書類はメールで送る、とのことです。","key":"急ぎの書類はメールで送る、とのことです。"},
+{"speaker":"Dooryoo","text":"そう。よかった。じゃあ、メールをチェックしてみるよ。ありがとう。"},
+{"speaker":"Student","text":"はい、お願いします。"}
+]}

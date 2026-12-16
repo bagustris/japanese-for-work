@@ -1,0 +1,10 @@
+fugashi
+unidic-lite
+pykakasi
+numpy
+scipy
+soundfile
+rich
+onnxruntime
+sherpa-onnx
+git+https://github.com/bagustris/audiokit

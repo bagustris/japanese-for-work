@@ -1,0 +1,13 @@
+{"lines":[
+{"speaker":"Jooshi","text":"チューさん、ちょっとお願いがあるんだけど、いいかな。"},
+{"speaker":"Student","text":"なんですか。"},
+{"speaker":"Jooshi","text":"この図面で修正が見つかって、直さなければならないんだよ。"},
+{"speaker":"Student","text":"そうですか。"},
+{"speaker":"Jooshi","text":"ちょっと修正が多いんだけど、今日の４時までにやってくれるかな。"},
+{"speaker":"Student","text":"あの、実は今、別の仕事を頼まれています。","key":"あの、実は今、別の仕事を頼まれています。"},
+{"speaker":"Jooshi","text":"それはどんな仕事なの。"},
+{"speaker":"Student","text":"和田さんから、今日の4時までにこの図面の直しを頼まれました。"},
+{"speaker":"Student","text":"どちらを先にすればよろしいでしょうか。"},
+{"speaker":"Jooshi","text":"そうか。じゃあ、これは別の人に頼んでみるよ。"},
+{"speaker":"Student","text":"すみません。よろしくお願いします。"}
+]}

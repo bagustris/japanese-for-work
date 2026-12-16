@@ -2,7 +2,7 @@
 {%- if d -%}
 <div class="dialogue" data-skit="{{ include.skit }}">
 {%- for l in d.lines -%}
-<p class="dl{% if l.key %} dl-key{% endif %}"{% if l.start %} data-start="{{ l.start }}"{% endif %}><span class="speaker">{{ l.speaker }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] }}</span>{% else %}{{ c[0] }}{% endif %}{% endfor %}</span></p>
+<p class="dl{% if l.key %} dl-key{% endif %}"{% if l.start %} data-start="{{ l.start }}" tabindex="0" role="button"{% endif %}><span class="speaker">{{ l.speaker | escape }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] | escape }}</span>{% else %}{{ c[0] | escape }}{% endif %}{% endfor %}</span></p>
 {%- endfor -%}
 </div>
 {%- else -%}

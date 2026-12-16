@@ -30,6 +30,7 @@ audio::-webkit-media-controls-panel {
 .dialogue { margin: 1em 0; padding: .4em 1em; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; }
 .dialogue .dl { display: flex; gap: .8em; margin: .35em 0; padding: .35em .5em; border-radius: 6px; line-height: 1.9; font-size: 1.1rem; }
 .dialogue .dl[data-start] { cursor: pointer; }
+.dialogue .dl:focus-visible { outline: 2px solid #159957; outline-offset: 1px; }
 .dialogue .speaker { flex: 0 0 5.5em; text-align: right; color: #159957; font-size: .8em; font-weight: 600; }
 .dialogue .jp { flex: 1; }
 .dialogue .w { border-radius: 3px; transition: background-color .08s; }

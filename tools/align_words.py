@@ -54,6 +54,10 @@ def num_kana(n):
     if n == 0:
         return "ぜろ"
     out = ""
+    if n >= 10000:  # 万 tier (below 億 is plenty for workplace amounts)
+        q, n = divmod(n, 10000)
+        out = num_kana(q) + "まん"
+        return out + (num_kana(n) if n else "")
     for unit, name in ((1000, "せん"), (100, "ひゃく"), (10, "じゅう")):
         q, n = divmod(n, unit)
         if q:
@@ -182,7 +186,7 @@ def main():
         else:
             try:
                 old = json.loads(out.read_text())["lines"]
-                if [("".join(c[0] for c in r["chunks"]), r["speaker"]) for r in old] != [(l["text"], l["speaker"]) for l in lines]:
+                if [("".join(c[0] for c in r["chunks"]), r["speaker"], r.get("key")) for r in old] != [(l["text"], l["speaker"], l.get("key") or None) for l in lines]:
                     state = "stale"
             except (ValueError, KeyError, TypeError):
                 state = "stale"

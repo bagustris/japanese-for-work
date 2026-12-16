@@ -23,7 +23,7 @@ You work at a company and are meeting with clients for the first time. Your supe
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit11" pdf="../conversation/ejfw_skit11_b.pdf" %}
+{% include dialogue.html skit="skit11" pdf="/conversation/ejfw_skit11_b.pdf" %}
 
 ---
 

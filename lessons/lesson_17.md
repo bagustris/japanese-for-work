@@ -23,7 +23,7 @@ You are a manager or senior colleague who has noticed that a subordinate (Wada-s
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit17" pdf="../conversation/ejfw_skit17_b.pdf" %}
+{% include dialogue.html skit="skit17" pdf="/conversation/ejfw_skit17_b.pdf" %}
 
 ---
 

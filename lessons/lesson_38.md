@@ -23,7 +23,7 @@ You're working at a paper manufacturer. Your coworker is in charge of preparing 
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit38" pdf="../conversation/ejfw_skit38_b.pdf" %}
+{% include dialogue.html skit="skit38" pdf="/conversation/ejfw_skit38_b.pdf" %}
 
 ---
 

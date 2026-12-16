@@ -23,7 +23,7 @@ You work at a company reception desk and are responsible for answering phone cal
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit13" pdf="../conversation/ejfw_skit13_b.pdf" %}
+{% include dialogue.html skit="skit13" pdf="/conversation/ejfw_skit13_b.pdf" %}
 
 ---
 

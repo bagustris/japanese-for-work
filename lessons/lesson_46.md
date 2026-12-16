@@ -24,7 +24,7 @@ You're working as an auto mechanic. While inspecting a customer's car for the re
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit46" pdf="../conversation/ejfw_skit46_b.pdf" %}
+{% include dialogue.html skit="skit46" pdf="/conversation/ejfw_skit46_b.pdf" %}
 
 ---
 

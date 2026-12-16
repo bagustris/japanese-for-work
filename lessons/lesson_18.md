@@ -23,7 +23,7 @@ You work at a care facility or hospital, and a family member is visiting their e
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit18" pdf="../conversation/ejfw_skit18_b.pdf" %}
+{% include dialogue.html skit="skit18" pdf="/conversation/ejfw_skit18_b.pdf" %}
 
 ---
 

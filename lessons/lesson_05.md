@@ -23,7 +23,7 @@ You work at a company. Your department head (部長) has just returned to the of
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit05" pdf="../conversation/ejfw_skit05_b.pdf" %}
+{% include dialogue.html skit="skit05" pdf="/conversation/ejfw_skit05_b.pdf" %}
 
 ---
 

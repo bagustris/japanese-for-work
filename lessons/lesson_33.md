@@ -23,7 +23,7 @@ You work as a carpenter helping to construct homes. After your lunch break, a ne
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit33" pdf="../conversation/ejfw_skit33_b.pdf" %}
+{% include dialogue.html skit="skit33" pdf="/conversation/ejfw_skit33_b.pdf" %}
 
 ---
 

@@ -41,7 +41,7 @@ SKIP_POS1 = {"補助記号", "空白"}
 
 _tagger = fugashi.Tagger()
 _kks = pykakasi.kakasi()
-_vocab = set(json.loads((MODEL_DIR / "vocab.json").read_text())) if (MODEL_DIR / "vocab.json").exists() else set()
+_vocab = set(json.loads((MODEL_DIR / "vocab.json").read_text(encoding="utf-8"))) if (MODEL_DIR / "vocab.json").exists() else set()
 
 
 def kata2hira(s):
@@ -84,13 +84,17 @@ def reading(tok):
 
 def units(text):
     """Split a line into highlight units: [(c0, c1, kana)] with kana joined per unit."""
+    # Stage directions such as （電話） or （図面を見ながら） are not spoken: keep them out of the alignment.
+    silent = set()
+    for m in re.finditer(r"[（(][^）)]*[）)]", text):
+        silent.update(range(m.start(), m.end()))
     toks, pos = [], 0
     for t in _tagger(text):
         i = text.find(t.surface, pos)
         if i < 0:
             continue
         pos = i + len(t.surface)
-        if t.feature.pos1 in SKIP_POS1 or not t.surface.strip():
+        if t.feature.pos1 in SKIP_POS1 or not t.surface.strip() or i in silent:
             continue
         toks.append((i, pos, t.feature.pos1, reading(t)))
     merged = []  # digit runs (３,０ -> ３０) become one token so they read as one number
@@ -177,7 +181,7 @@ def main():
             sys.exit(f"error: no transcript for skit {a.skit}")
     for f in files:
         skit = f.stem[4:]
-        lines = json.loads(f.read_text())["lines"]
+        lines = json.loads(f.read_text(encoding="utf-8"))["lines"]
         out = OUT / f"skit{skit}.json"
         per_line = [units(ln["text"]) for ln in lines]
         state = None
@@ -185,7 +189,7 @@ def main():
             state = "missing"
         else:
             try:
-                old = json.loads(out.read_text())["lines"]
+                old = json.loads(out.read_text(encoding="utf-8"))["lines"]
                 if [("".join(c[0] for c in r["chunks"]), r["speaker"], r.get("key")) for r in old] != [(l["text"], l["speaker"], l.get("key") or None) for l in lines]:
                     state = "stale"
             except (ValueError, KeyError, TypeError):
@@ -217,7 +221,7 @@ def main():
         bad += miss
         OUT.mkdir(parents=True, exist_ok=True)
         tmp = out.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"unaligned": miss, "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n")
+        tmp.write_text(json.dumps({"unaligned": miss, "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         tmp.replace(out)
         print(f"skit{skit}: {len(flat)} units, {miss} unaligned", flush=True)
     if a.check:

@@ -2,12 +2,12 @@
 {%- if d -%}
 <div class="dialogue" data-skit="{{ include.skit }}">
 {%- for l in d.lines -%}
-<p class="dl{% if l.key %} dl-key{% endif %}"{% if l.start %} data-start="{{ l.start }}" tabindex="0" role="button"{% endif %}><span class="speaker">{{ l.speaker | escape }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] | escape }}</span>{% else %}{{ c[0] | escape }}{% endif %}{% endfor %}</span></p>
+<p class="dl{% if l.key %} dl-key{% endif %}{% if l.speaker == "" %} dl-note{% endif %}"{% if l.start %} data-start="{{ l.start }}" tabindex="0" role="button"{% endif %}><span class="speaker">{{ l.speaker | escape }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] | escape }}</span>{% else %}{{ c[0] | escape }}{% endif %}{% endfor %}</span></p>
 {%- endfor -%}
 </div>
 {%- else -%}
-<iframe src="{{ include.pdf }}" width="100%" height="520" class="transcript-pdf"></iframe>
+<iframe src="{{ include.pdf | relative_url }}" width="100%" height="520" class="transcript-pdf"></iframe>
 {%- endif -%}
 {%- if include.pdf %}
-<p class="dialogue-pdf"><a href="{{ include.pdf }}">Original transcript (PDF)</a></p>
+<p class="dialogue-pdf"><a href="{{ include.pdf | relative_url }}">Original transcript (PDF)</a></p>
 {%- endif -%}

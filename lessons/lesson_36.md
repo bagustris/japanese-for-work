@@ -23,7 +23,7 @@ You're working at a shipping company. You've received a shipment of five crates,
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit36" pdf="../conversation/ejfw_skit36_b.pdf" %}
+{% include dialogue.html skit="skit36" pdf="/conversation/ejfw_skit36_b.pdf" %}
 
 ---
 

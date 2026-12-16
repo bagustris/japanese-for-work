@@ -23,7 +23,7 @@ You're working at a renovation company. A client is asking you about the cost of
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit37" pdf="../conversation/ejfw_skit37_b.pdf" %}
+{% include dialogue.html skit="skit37" pdf="/conversation/ejfw_skit37_b.pdf" %}
 
 ---
 

@@ -23,7 +23,7 @@ You work at a media company writing articles about restaurants. Your coworker in
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit02" pdf="../conversation/ejfw_skit02_b.pdf" %}
+{% include dialogue.html skit="skit02" pdf="/conversation/ejfw_skit02_b.pdf" %}
 
 ---
 

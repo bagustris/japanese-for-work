@@ -18,7 +18,7 @@ lesson: 47
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit47" pdf="../conversation/ejfw_skit47_b.pdf" %}
+{% include dialogue.html skit="skit47" pdf="/conversation/ejfw_skit47_b.pdf" %}
 
 ## Overview
 

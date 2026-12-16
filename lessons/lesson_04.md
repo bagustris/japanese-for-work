@@ -23,7 +23,7 @@ You work at a travel company. Your supervisor asks you to present information ab
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit04" pdf="../conversation/ejfw_skit04_b.pdf" %}
+{% include dialogue.html skit="skit04" pdf="/conversation/ejfw_skit04_b.pdf" %}
 
 ---
 

@@ -23,7 +23,7 @@ You're working at a real estate company. A client calls after a property viewing
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit43" pdf="../conversation/ejfw_skit43_b.pdf" %}
+{% include dialogue.html skit="skit43" pdf="/conversation/ejfw_skit43_b.pdf" %}
 
 ---
 

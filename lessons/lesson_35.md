@@ -23,7 +23,7 @@ You're working at a wholesale store dealing in food products. A buyer from a sup
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit35" pdf="../conversation/ejfw_skit35_b.pdf" %}
+{% include dialogue.html skit="skit35" pdf="/conversation/ejfw_skit35_b.pdf" %}
 
 ---
 

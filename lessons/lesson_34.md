@@ -23,7 +23,7 @@ You work as a guard at a construction site. Two trucks will be arriving shortly.
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit34" pdf="../conversation/ejfw_skit34_b.pdf" %}
+{% include dialogue.html skit="skit34" pdf="/conversation/ejfw_skit34_b.pdf" %}
 
 ---
 

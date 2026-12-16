@@ -23,7 +23,7 @@ You're working at a metalworking company. In a meeting, your factory manager use
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit45" pdf="../conversation/ejfw_skit45_b.pdf" %}
+{% include dialogue.html skit="skit45" pdf="/conversation/ejfw_skit45_b.pdf" %}
 
 ---
 

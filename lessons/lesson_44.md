@@ -23,7 +23,7 @@ You're working at a metalworking company. You want to request a day off next mon
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit44" pdf="../conversation/ejfw_skit44_b.pdf" %}
+{% include dialogue.html skit="skit44" pdf="/conversation/ejfw_skit44_b.pdf" %}
 
 ---
 

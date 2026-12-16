@@ -23,7 +23,7 @@ You are in a meeting with a client. The formal part of the discussion is wrappin
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit25" pdf="../conversation/ejfw_skit25_b.pdf" %}
+{% include dialogue.html skit="skit25" pdf="/conversation/ejfw_skit25_b.pdf" %}
 
 ---
 

@@ -23,7 +23,7 @@ You are working on a project with a deadline of today at noon. A colleague asks 
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit23" pdf="../conversation/ejfw_skit23_b.pdf" %}
+{% include dialogue.html skit="skit23" pdf="/conversation/ejfw_skit23_b.pdf" %}
 
 ---
 

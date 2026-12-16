@@ -23,7 +23,7 @@ You are a server/waitress at a restaurant. Two customers have been waiting for t
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit19" pdf="../conversation/ejfw_skit19_b.pdf" %}
+{% include dialogue.html skit="skit19" pdf="/conversation/ejfw_skit19_b.pdf" %}
 
 ---
 

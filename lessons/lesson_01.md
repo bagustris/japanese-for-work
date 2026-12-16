@@ -23,7 +23,7 @@ You work at a company and your department head (部長, buchoo) stayed late to h
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit01" pdf="../conversation/ejfw_skit01_b.pdf" %}
+{% include dialogue.html skit="skit01" pdf="/conversation/ejfw_skit01_b.pdf" %}
 
 ---
 

@@ -23,7 +23,7 @@ You are an engineer or product developer who has completed modifications to a de
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit15" pdf="../conversation/ejfw_skit15_b.pdf" %}
+{% include dialogue.html skit="skit15" pdf="/conversation/ejfw_skit15_b.pdf" %}
 
 ---
 

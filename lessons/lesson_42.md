@@ -23,7 +23,7 @@ You're working in design at an architecture firm. A foreman calls from a jobsite
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit42" pdf="../conversation/ejfw_skit42_b.pdf" %}
+{% include dialogue.html skit="skit42" pdf="/conversation/ejfw_skit42_b.pdf" %}
 
 ---
 

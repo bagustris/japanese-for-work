@@ -23,7 +23,7 @@ You're working at a care facility for the elderly. At a meeting, your supervisor
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit39" pdf="../conversation/ejfw_skit39_b.pdf" %}
+{% include dialogue.html skit="skit39" pdf="/conversation/ejfw_skit39_b.pdf" %}
 
 ---
 

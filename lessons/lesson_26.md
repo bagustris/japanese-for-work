@@ -23,7 +23,7 @@ You're a mechanic at an auto repair shop. Your junior (koohai) has just been rep
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit26" pdf="../conversation/ejfw_skit26_b.pdf" %}
+{% include dialogue.html skit="skit26" pdf="/conversation/ejfw_skit26_b.pdf" %}
 
 ---
 

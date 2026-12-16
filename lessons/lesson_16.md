@@ -23,7 +23,7 @@ You work for a company that has just received an urgent order, but you don't hav
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit16" pdf="../conversation/ejfw_skit16_b.pdf" %}
+{% include dialogue.html skit="skit16" pdf="/conversation/ejfw_skit16_b.pdf" %}
 
 ---
 

@@ -23,7 +23,7 @@ You work at a cleaning company. During the morning meeting, the chief gives inst
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit28" pdf="../conversation/ejfw_skit28_b.pdf" %}
+{% include dialogue.html skit="skit28" pdf="/conversation/ejfw_skit28_b.pdf" %}
 
 ---
 

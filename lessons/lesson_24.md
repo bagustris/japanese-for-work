@@ -23,7 +23,7 @@ You are working at a pizza oven manufacturing company. A client, a pizzeria, cal
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit24" pdf="../conversation/ejfw_skit24_b.pdf" %}
+{% include dialogue.html skit="skit24" pdf="/conversation/ejfw_skit24_b.pdf" %}
 
 ---
 

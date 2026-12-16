@@ -23,7 +23,7 @@ You work at a company and have just returned to the office from an errand. Your 
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit12" pdf="../conversation/ejfw_skit12_b.pdf" %}
+{% include dialogue.html skit="skit12" pdf="/conversation/ejfw_skit12_b.pdf" %}
 
 ---
 

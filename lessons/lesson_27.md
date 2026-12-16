@@ -23,7 +23,7 @@ You work at a farm packaging produce for shipment. Today there are many orders, 
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit27" pdf="../conversation/ejfw_skit27_b.pdf" %}
+{% include dialogue.html skit="skit27" pdf="/conversation/ejfw_skit27_b.pdf" %}
 
 ---
 

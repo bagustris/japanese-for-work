@@ -158,7 +158,8 @@ Each lesson shows the skit's conversation as text (transcribed from `conversatio
 click a word or line to jump to it.
 
 ```bash
-python3 -m venv --without-pip .venv   # or a normal venv; then install tools/requirements.txt
+python3 -m venv .venv                  # needs python3-venv; pip must be available in it
+.venv/bin/python -m pip install -r tools/requirements.txt
 git clone https://github.com/bagustris/sherox ../sherox
 bash tools/fetch_align_model.sh        # Japanese hiragana CTC model -> work/models/ (git-ignored)
 .venv/bin/python tools/align_words.py  # forced alignment -> _data/dialogue/skitNN.json

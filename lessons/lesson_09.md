@@ -26,7 +26,7 @@ lesson: 9
 
 ### Conversation Transcript
 
-{% include dialogue.html skit="skit09" pdf="../conversation/ejfw_skit09_b.pdf" %}
+{% include dialogue.html skit="skit09" pdf="/conversation/ejfw_skit09_b.pdf" %}
 
 ---
 

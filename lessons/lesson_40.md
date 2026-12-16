@@ -23,7 +23,7 @@ You're working in airport operations, going over the daily schedule with your su
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit40" pdf="../conversation/ejfw_skit40_b.pdf" %}
+{% include dialogue.html skit="skit40" pdf="/conversation/ejfw_skit40_b.pdf" %}
 
 ---
 

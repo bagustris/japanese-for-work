@@ -37,5 +37,6 @@ audio::-webkit-media-controls-panel {
 .dialogue .w.now { background: rgba(21, 153, 87, .28); box-shadow: 0 0 0 2px rgba(21, 153, 87, .28); }
 .dialogue .dl.now-line { background: #f1f8f4; }
 .dialogue .dl-key .jp { text-decoration: underline 2px solid #e5534b; text-underline-offset: 5px; }
+.dialogue .dl-note .jp { color: #666; font-style: italic; font-size: .9em; }
 .dialogue-pdf { font-size: .85em; text-align: right; margin: 0; }
 @media (max-width: 480px) { .dialogue .dl { flex-direction: column; gap: 0; } .dialogue .speaker { text-align: left; flex: none; } }

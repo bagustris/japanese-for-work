@@ -23,7 +23,7 @@ You work at a company and your superior asks you for a recommendation about aqua
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit03" pdf="../conversation/ejfw_skit03_b.pdf" %}
+{% include dialogue.html skit="skit03" pdf="/conversation/ejfw_skit03_b.pdf" %}
 
 ---
 

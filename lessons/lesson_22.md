@@ -23,7 +23,7 @@ You are in a meeting with your department. The discussion about the next project
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit22" pdf="../conversation/ejfw_skit22_b.pdf" %}
+{% include dialogue.html skit="skit22" pdf="/conversation/ejfw_skit22_b.pdf" %}
 
 ---
 

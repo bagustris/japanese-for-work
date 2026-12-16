@@ -23,7 +23,7 @@ You're working in a restaurant kitchen during a busy shift. Multiple group custo
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit30" pdf="../conversation/ejfw_skit30_b.pdf" %}
+{% include dialogue.html skit="skit30" pdf="/conversation/ejfw_skit30_b.pdf" %}
 
 ---
 

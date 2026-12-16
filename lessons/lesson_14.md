@@ -23,7 +23,7 @@ You are working at your desk when a superior approaches and asks you to complete
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit14" pdf="../conversation/ejfw_skit14_b.pdf" %}
+{% include dialogue.html skit="skit14" pdf="/conversation/ejfw_skit14_b.pdf" %}
 
 ---
 

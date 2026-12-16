@@ -23,7 +23,7 @@ You are a taxi driver who has been hired to take a passenger to Tokyo Station. T
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit20" pdf="../conversation/ejfw_skit20_b.pdf" %}
+{% include dialogue.html skit="skit20" pdf="/conversation/ejfw_skit20_b.pdf" %}
 
 ---
 

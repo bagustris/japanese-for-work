@@ -23,7 +23,7 @@ You're working at a construction site. During lunch break, your colleague Wada s
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit29" pdf="../conversation/ejfw_skit29_b.pdf" %}
+{% include dialogue.html skit="skit29" pdf="/conversation/ejfw_skit29_b.pdf" %}
 
 ---
 

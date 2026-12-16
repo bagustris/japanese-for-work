@@ -23,7 +23,7 @@ You are working at the head office. You are visiting a franchise store to explai
 
 ## Conversation Transcript
 
-{% include dialogue.html skit="skit21" pdf="../conversation/ejfw_skit21_b.pdf" %}
+{% include dialogue.html skit="skit21" pdf="/conversation/ejfw_skit21_b.pdf" %}
 
 ---
 

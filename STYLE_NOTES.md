@@ -13,7 +13,7 @@ The lesson files have **two different formatting styles** due to their different
 ### Style 2: Lessons 34-48 (Newly Created)
 - **Header format:** `# Lesson #N: [Japanese title with romanization]`
 - **Second line:** `## [English description]`
-- **Third line:** `**English Title:** [English description]`
+- **Third line:** `**English:** [English description]`
 - **Content structure:** More comprehensive with clear sections
   - Role-play Setup
   - Full Script & Explanation

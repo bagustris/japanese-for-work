@@ -15,6 +15,7 @@ Existing files are kept unless --force or stale (the transcript text changed). -
 lists stale/missing skits (no model needed; exit status 1 if any).
 """
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -128,6 +129,10 @@ def check_vocab(skit, us):
             print(f"warn skit{skit}: unit @{c0}-{c1} has chars outside vocab: {''.join(bad)} ({kana})", file=sys.stderr)
 
 
+def mp3_sha1(path):
+    return hashlib.sha1(path.read_bytes()).hexdigest()
+
+
 def read_audio(path):
     """Decode an mp3 and return 16 kHz mono float32 samples."""
     x, sr = sf.read(str(path), dtype="float32", always_2d=True)
@@ -192,6 +197,8 @@ def main():
                 old = json.loads(out.read_text(encoding="utf-8"))["lines"]
                 if [("".join(c[0] for c in r["chunks"]), r["speaker"], r.get("key")) for r in old] != [(l["text"], l["speaker"], l.get("key") or None) for l in lines]:
                     state = "stale"
+                elif json.loads(out.read_text(encoding="utf-8")).get("mp3_sha1") != mp3_sha1(ROOT / "mp3" / f"skit{skit}.mp3"):
+                    state = "stale"  # the audio was replaced: old timings no longer fit
             except (ValueError, KeyError, TypeError):
                 state = "stale"
         if state is None and not a.force:
@@ -203,6 +210,8 @@ def main():
         for us in per_line:
             check_vocab(skit, us)
         mp3 = ROOT / "mp3" / f"skit{skit}.mp3"
+        if state == "stale":  # never leave timings for old text/audio live while (re)aligning
+            out.unlink()
         if backend is None:
             from sherox.alignment import get_backend
             backend = get_backend("ctc", model_dir=str(MODEL_DIR), num_threads=8, language="ja")
@@ -213,15 +222,13 @@ def main():
         except Exception as e:  # noqa: BLE001 - keep going, report at the end
             print(f"FAIL skit{skit}: {e}", file=sys.stderr)
             failed += 1
-            if state == "stale":  # no highlight is better than one on the wrong words
-                out.unlink()
-            continue
+            continue  # a stale output was already removed above
         rows, miss = build(lines, per_line, res)
         total += len(flat)
         bad += miss
         OUT.mkdir(parents=True, exist_ok=True)
         tmp = out.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"unaligned": miss, "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        tmp.write_text(json.dumps({"unaligned": miss, "mp3_sha1": mp3_sha1(mp3), "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         tmp.replace(out)
         print(f"skit{skit}: {len(flat)} units, {miss} unaligned", flush=True)
     if a.check:

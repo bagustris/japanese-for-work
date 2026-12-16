@@ -12,6 +12,6 @@
 {"speaker":"Student","text":"よろしければ、和田から折り返し電話させましょうか。"},
 {"speaker":"Client","text":"ああ！助かります。"},
 {"speaker":"Student","text":"あ、今、和田の電話が終わりました。少々お待ちください。"},
-{"speaker":"","text":"（Ｋ＆Ｌカンパニーの金子さんからお電話です。）"},
+{"speaker":"Student","text":"Ｋ＆Ｌカンパニーの金子さんからお電話です。"},
 {"speaker":"Coworker","text":"ありがとう。"}
 ]}

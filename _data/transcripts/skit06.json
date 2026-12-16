@@ -1,0 +1,16 @@
+{"lines":[
+{"speaker":"Buchoo","text":"和田君、進捗はどう？"},
+{"speaker":"Dooryoo","text":"はい、あとちょっとです。"},
+{"speaker":"Buchoo","text":"ブオンさんはどう？今日中にできるかな？"},
+{"speaker":"Student","text":"すみません、今日中は難しいです。"},
+{"speaker":"Dooryoo","text":"部長、その仕事、僕が引き受けます。"},
+{"speaker":"Buchoo","text":"そうか、ありがとう。じゃあ、和田くん頼んだよ。"},
+{"speaker":"Dooryoo","text":"任せてね。"},
+{"speaker":"Student","text":"和田さん、ありがとうございます。助かります。"},
+{"speaker":"Dooryoo","text":"どういたしまして。"},
+{"speaker":"Student","text":"部長。"},
+{"speaker":"Buchoo","text":"うん。"},
+{"speaker":"Student","text":"すみませんが、お先に失礼してもよろしいでしょうか。","key":"お先に失礼してもよろしいでしょうか。"},
+{"speaker":"Buchoo","text":"ああ、いいよ。明日は大丈夫だよね。"},
+{"speaker":"Student","text":"はい、明日は大丈夫です。よろしくお願いします。"}
+]}

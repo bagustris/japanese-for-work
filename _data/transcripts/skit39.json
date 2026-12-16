@@ -1,0 +1,15 @@
+{"lines":[
+{"speaker":"Coworker","text":"おはよう。"},
+{"speaker":"Student","text":"田中さん、どうしました？具合が悪そうですよ。"},
+{"speaker":"Coworker","text":"実は、起きたときからお腹が痛くて。昨日冷たいもの食べ過ぎたのかな。"},
+{"speaker":"Student","text":"大丈夫ですか？無理しないで病院に行って休んだほうがいいですよ。"},
+{"speaker":"Coworker","text":"でも、今日も忙しいから、休むとみんなに悪いし…。"},
+{"speaker":"Student","text":"私が代わりに連絡しますよ。"},
+{"speaker":"Superior","text":"はい、鈴木です。どうしましたか。"},
+{"speaker":"Student","text":"実は、田中さんが体調不良のため、シフトの調整をお願いできませんか。","key":"田中さんが体調不良のため、シフトの調整をお願いできませんか。"},
+{"speaker":"Superior","text":"あ、分かりました。要員は何とかするので、心配しないでください。田中さんの具合はどうですか。"},
+{"speaker":"Student","text":"お腹が痛くて苦しそうです。"},
+{"speaker":"Superior","text":"そうですか。では、すぐ病院に行かせてください。あと、結果が分かったら本人から電話をさせてください。"},
+{"speaker":"Student","text":"分かりました。"},
+{"speaker":"Superior","text":"連絡ありがとうございました。"}
+]}

@@ -21,6 +21,12 @@ You're working at a paper products company. Your coworker, Tanaka-san, has been 
 
 ---
 
+## Conversation Transcript
+
+{% include dialogue.html skit="skit41" %}
+
+---
+
 ## Full Script & Explanation
 
 ### Observing the Situation

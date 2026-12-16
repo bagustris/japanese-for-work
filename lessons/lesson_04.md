@@ -23,9 +23,7 @@ You work at a travel company. Your supervisor asks you to present information ab
 
 ## Conversation Transcript
 
-<iframe src="../conversation/ejfw_skit04_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
-  <a href="../conversation/ejfw_skit04_b.pdf">View conversation transcript PDF</a>
-</iframe>
+{% include dialogue.html skit="skit04" pdf="/conversation/ejfw_skit04_b.pdf" %}
 
 ---
 

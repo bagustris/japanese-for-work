@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Waitstaff","text":"すみません、２番テーブルのお客様の前菜はまだですか。"},
+{"speaker":"Appetizer chef","text":"今ちょうど盛りつけているところです。"},
+{"speaker":"Waitstaff","text":"ワンさん、このあと１番テーブルはデザートになりますけど、できていますか。"},
+{"speaker":"Student","text":"まだです。あともう少しかかります。"},
+{"speaker":"Waitstaff","text":"皆さん、お客様をお待たせしないようお願いしますね！"},
+{"speaker":"All staff","text":"はい！"},
+{"speaker":"Appetizer chef","text":"これじゃあ、全然人手が足りませんね。一気に５組も団体さんが入ったら追いつかないですよ。ワンさんは大丈夫そうですか。"},
+{"speaker":"Student","text":"なんとか大丈夫です。"},
+{"speaker":"Waitstaff","text":"２番テーブルのお客様から「前菜を１０分以上も待っている」とクレームが入りました。大至急仕上げてください！ワンさん、デザートもそろそろですから！"},
+{"speaker":"Appetizer chef","text":"あー、どうしよう！まずい、間に合わないよ…。ワンさん、ちょっとだけこっちの仕事を手伝ってくれませんか。"},
+{"speaker":"Student","text":"すみません、今はちょっと手が離せません。終わり次第お手伝いします。","key":"すみません、今はちょっと手が離せません。終わり次第お手伝いします。"},
+{"speaker":"Appetizer chef","text":"そうですか…。じゃあ、終わったらお願いします。"},
+{"speaker":"Student","text":"分かりました。"},
+{"speaker":"Main dish chef","text":"じゃあ、私が手伝いましょうか。"},
+{"speaker":"Appetizer chef","text":"ありがとうございます！"}
+]}

@@ -1,0 +1,16 @@
+{"lines":[
+{"speaker":"Client１","text":"面会は何時まででしたっけ。"},
+{"speaker":"Student","text":"面会時間は、午後7時30分までになっております。"},
+{"speaker":"Client２","text":"それなら仕事終わりでも来られるね。父もこれで安心です。"},
+{"speaker":"Client２","text":"部屋も気に入ってくれたようですし、いろいろよろしくお願いします。"},
+{"speaker":"Student","text":"よろしくお願いいたします。"},
+{"speaker":"Client２","text":"じゃ、そろそろ失礼しようか。"},
+{"speaker":"Client１","text":"どうもありがとうございました。"},
+{"speaker":"Client１","text":"あのこれ、少しですが、どうぞ皆さんで召し上がってください。"},
+{"speaker":"Student","text":"お気持ちだけ頂きます。"},
+{"speaker":"Client１","text":"いえいえ。"},
+{"speaker":"Student","text":"お気持ちはありがたいのですが、受け取らない決まりになっております。","key":"お気持ちはありがたいのですが、受け取らない決まりになっております。"},
+{"speaker":"Client１","text":"そうなんですか。"},
+{"speaker":"Client２","text":"施設の決まりだから仕方ないよ。これで失礼しよう。"},
+{"speaker":"Client１・２","text":"失礼いたします。"}
+]}

@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Passenger１","text":"運転手さん、予約した和田です。"},
+{"speaker":"Student","text":"お待ちしておりました。"},
+{"speaker":"Passenger１","text":"この荷物、後ろに入れてもらえますか"},
+{"speaker":"Student","text":"お預かりします。"},
+{"speaker":"Passenger２","text":"あっ、新幹線に間に合うかな。乗ろう！"},
+{"speaker":"Student","text":"ドアをお閉めします。ご注意ください。"},
+{"speaker":"Passenger１","text":"１４時の新幹線に乗りたいんです。急いで東京駅までお願いします。"},
+{"speaker":"Student","text":"かしこまりました。ナビでお調べいたします。"},
+{"speaker":"Passenger１","text":"大丈夫ですか。あと３０分でいけますか。"},
+{"speaker":"Student","text":"通常は３０分でいけますが、道路事情によって変わります。"},
+{"speaker":"Passenger１","text":"えっ、指定席とっているんですけど。"},
+{"speaker":"Student","text":"はい。承知いたしましたが、場合によっては間に合わないこともあります。よろしいでしょうか。","key":"場合によっては間に合わないこともあります。よろしいでしょうか。"},
+{"speaker":"Customer２","text":"まぁ、安全第一だから、仕方ないね。昼ごはんでも食べるか。"},
+{"speaker":"Passenger１","text":"そうですね。"},
+{"speaker":"Student","text":"では、出発します。"}
+]}

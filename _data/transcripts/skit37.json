@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Client 1","text":"ファラさん、部長の鈴木にもう少し製品について説明していただけますか。"},
+{"speaker":"Student","text":"はい。わが社の製品の売りは、優れた耐久性でございます。環境にもやさしいと評価されています。"},
+{"speaker":"Client 2","text":"ちょうど工場を全面リニューアルしていこうと考えてまして。御社の製品には期待していますよ。"},
+{"speaker":"Student","text":"ありがとうございます。"},
+{"speaker":"Client 1","text":"ファラさん、今日は見積書をお持ちですよね。"},
+{"speaker":"Student","text":"はい。こちらが弊社からのご提案です。ご確認ください。"},
+{"speaker":"Client 2","text":"うーん、これだとちょっと…。"},
+{"speaker":"Client 1","text":"そうですね…。"},
+{"speaker":"Client 2","text":"50台でこの価格ですよね。"},
+{"speaker":"Student","text":"はい。"},
+{"speaker":"Client 2","text":"２割ぐらい下げてくれたら、予算的にもありがたいんですが。"},
+{"speaker":"Student","text":"そうですか。"},
+{"speaker":"Client 2","text":"検討の余地はありませんか。"},
+{"speaker":"Student","text":"はい、上司と相談しますので、この件は、いったん持ち帰らせていただけますでしょうか。","key":"この件は、いったん持ち帰らせていただけますでしょうか。"},
+{"speaker":"Client 2","text":"いいお返事、お待ちしてますね。"}
+]}

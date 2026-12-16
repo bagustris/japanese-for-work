@@ -1,0 +1,15 @@
+{"lines":[
+{"speaker":"Koohai","text":"すみません。"},
+{"speaker":"Student","text":"どうしましたか。"},
+{"speaker":"Koohai","text":"部長から、この書類を斎藤さんに渡すように言われました。"},
+{"speaker":"Koohai","text":"どのフロアにいる人か分かりますか。"},
+{"speaker":"Student","text":"ああ。それなら、これを見るといいですよ。","key":"それなら、これを見るといいですよ。"},
+{"speaker":"Student","text":"これは全社員の配席表です。これで確認できますよ。"},
+{"speaker":"Koohai","text":"あ、斎藤さんは３階のこの席ですね。"},
+{"speaker":"Koohai","text":"わかりました。ありがとうございます。"},
+{"speaker":"Koohai","text":"あともう一つだけいいですか。"},
+{"speaker":"Koohai","text":"取引先の遠藤さんにメールを送りたいのですが、連絡先がわからなくて。"},
+{"speaker":"Student","text":"それなら、部長に聞くといいですよ。"},
+{"speaker":"Student","text":"遠藤さんと以前、仕事をしていましたから。"},
+{"speaker":"Koohai","text":"わかりました。ありがとうございます。"}
+]}

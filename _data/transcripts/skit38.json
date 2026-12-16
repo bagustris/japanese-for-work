@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Superior","text":"アウンさん、今回の案件、進捗はどう？"},
+{"speaker":"Student","text":"まだ終わっていません。"},
+{"speaker":"Superior","text":"もしかして、それは和田さんの分？"},
+{"speaker":"Student","text":"はい。"},
+{"speaker":"Superior","text":"先方への納期は今日中だったわよね。和田さん、この作業慣れてないのかな。"},
+{"speaker":"Superior","text":"あー、この手順で進めると結構時間かかりそうよ。"},
+{"speaker":"Superior","text":"和田さんの代わりに、残りの作業、アウンさんがやってくれる？よろしくね。"},
+{"speaker":"Student","text":"分かりました。"},
+{"speaker":"Coworker","text":"よし、やるぞ！"},
+{"speaker":"Student","text":"あのー、和田さん、よかったら私がやりましょうか。"},
+{"speaker":"Coworker","text":"いえ、これは僕が任された仕事なので。"},
+{"speaker":"Student","text":"でも、納期は今日中ですよね。"},
+{"speaker":"Coworker","text":"はい…。"},
+{"speaker":"Student","text":"納期が迫っていますので、今日のところは私に任せてください。","key":"納期が迫っていますので、今日のところは私に任せてください。"},
+{"speaker":"Coworker","text":"そうですね、じゃあお願いします。"}
+]}

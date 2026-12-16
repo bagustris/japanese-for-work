@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Client","text":"はい、EJ商事です。"},
+{"speaker":"Student","text":"大変お世話になっております。"},
+{"speaker":"Student","text":"Ｋ＆Ｌ社の劉と申しますが、和田様はいらっしゃいますでしょうか。"},
+{"speaker":"Client","text":"ああ、劉さん。和田です。"},
+{"speaker":"Student","text":"和田さんですか。あの、実は一つお願いがあるんですが。"},
+{"speaker":"Client","text":"はい、何でしょうか。"},
+{"speaker":"Student","text":"先日発注した材料の件なんですが、納期を早めていただけないでしょうか。"},
+{"speaker":"Client","text":"納期は来月の15日でしたよね。"},
+{"speaker":"Student","text":"はい。それを、今月末にしていただけませんか。"},
+{"speaker":"Client","text":"今月末ですか。それはちょっと…。"},
+{"speaker":"Student","text":"実は急な発注があって、材料が足りなくなりそうなんです。"},
+{"speaker":"Client","text":"そうですか…。難しいと思うんですよ。"},
+{"speaker":"Student","text":"そこを何とか、ご検討いただけませんでしょうか。","key":"そこを何とか、ご検討いただけませんでしょうか。"},
+{"speaker":"Client","text":"じゃあ、社内で一度相談してみます。"},
+{"speaker":"Student","text":"ありがとうございます。ご連絡お待ちしております。"}
+]}

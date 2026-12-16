@@ -23,9 +23,7 @@ You're working at a real estate company. A client calls after a property viewing
 
 ## Conversation Transcript
 
-<iframe src="../conversation/ejfw_skit43_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
-  <a href="../conversation/ejfw_skit43_b.pdf">View conversation transcript PDF</a>
-</iframe>
+{% include dialogue.html skit="skit43" pdf="/conversation/ejfw_skit43_b.pdf" %}
 
 ---
 

@@ -1,0 +1,12 @@
+{"lines":[
+{"speaker":"Student","text":"金子さん、今ちょっとお時間いいですか。"},
+{"speaker":"Jooshi","text":"ああ、いいですよ。"},
+{"speaker":"Student","text":"あの、設計図の変更が終わりました。"},
+{"speaker":"Jooshi","text":"そうですか。じゃあ、ちょっと見せてください。"},
+{"speaker":"Jooshi","text":"（図面を見ながら）前回のものと、どこが変わりましたか。"},
+{"speaker":"Student","text":"コストを下げるために、ここの部品を変えました。","key":"コストを下げるために、ここの部品を変えました。"},
+{"speaker":"Jooshi","text":"なるほど。少し部品が大きくなったようですね。問題ありませんか。"},
+{"speaker":"Student","text":"特にありません。"},
+{"speaker":"Jooshi","text":"そうですか。じゃあこれで次の作業を始めてください。"},
+{"speaker":"Student","text":"わかりました。"}
+]}

@@ -1,0 +1,17 @@
+{"lines":[
+{"speaker":"Student","text":"はい、イージージャパニーズです。"},
+{"speaker":"Client","text":"Ｋ＆Ｌカンパニーの金子と申しますが。"},
+{"speaker":"Student","text":"いつもお世話になっております。"},
+{"speaker":"Client","text":"お世話になっております。和田さんはいらっしゃいますか。"},
+{"speaker":"Student","text":"申し訳ありません。和田は他の電話に出ております。","key":"申し訳ありません。和田は他の電話に出ております。"},
+{"speaker":"Client","text":"では、田中さんはおいででしょうか。"},
+{"speaker":"Student","text":"申し訳ありません。田中は外出しております。"},
+{"speaker":"Client","text":"何時頃にお戻りになるでしょうか。"},
+{"speaker":"Student","text":"３時に戻る予定です。"},
+{"speaker":"Client","text":"そうかぁ。"},
+{"speaker":"Student","text":"よろしければ、和田から折り返し電話させましょうか。"},
+{"speaker":"Client","text":"ああ！助かります。"},
+{"speaker":"Student","text":"あ、今、和田の電話が終わりました。少々お待ちください。"},
+{"speaker":"Student","text":"Ｋ＆Ｌカンパニーの金子さんからお電話です。"},
+{"speaker":"Coworker","text":"ありがとう。"}
+]}

@@ -26,9 +26,7 @@ lesson: 8
 
 ### Conversation Transcript
 
-<iframe src="../conversation/ejfw_skit08_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
-  <a href="../conversation/ejfw_skit08_b.pdf">View conversation transcript PDF</a>
-</iframe>
+{% include dialogue.html skit="skit08" pdf="/conversation/ejfw_skit08_b.pdf" %}
 
 ---
 

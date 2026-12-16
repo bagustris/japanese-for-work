@@ -23,9 +23,7 @@ You work at a company and have just returned to the office from an errand. Your 
 
 ## Conversation Transcript
 
-<iframe src="../conversation/ejfw_skit12_b.pdf" width="100%" height="520" style="border: 1px solid #ddd; border-radius: 4px; margin: 1em 0;">
-  <a href="../conversation/ejfw_skit12_b.pdf">View conversation transcript PDF</a>
-</iframe>
+{% include dialogue.html skit="skit12" pdf="/conversation/ejfw_skit12_b.pdf" %}
 
 ---
 

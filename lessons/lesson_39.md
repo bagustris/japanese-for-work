@@ -10,7 +10,7 @@ lesson: 39
 
 **English:** Could you please adjust the shift schedule because Tanaka-san is not feeling well?  
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a care facility for the elderly. At a meeting, your supervisor asks you to take next Friday off because there are too many staff scheduled for that day.
 
@@ -27,7 +27,9 @@ You're working at a care facility for the elderly. At a meeting, your supervisor
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### The Meeting
 

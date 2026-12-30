@@ -24,17 +24,19 @@ lesson: 48
 
 This is the final review lesson that revisits important phrases and situations from the series. It features two workplace scenarios demonstrating essential business Japanese expressions for handling delays and schedule conflicts.
 
+*The two conversations below are not the ones in the recording above.*
+
 ---
 
-## SCENARIO 1: Delayed response to a client
+## Extra Practice 1: Delayed response to a client
 
-### Role-play Setup
+### Role-play Setup (Extra Practice)
 
 You're working at a real estate company. A client had asked you a question by phone, but you couldn't answer immediately. You call back to provide the answer.
 
 ---
 
-### The Dialogue
+### A Similar Conversation
 
 **Student**
 
@@ -90,15 +92,15 @@ No, I'm the one who caused you inconvenience.
 
 ---
 
-## SCENARIO 2: Schedule conflict adjustment
+## Extra Practice 2: Schedule conflict adjustment
 
-### Role-play Setup
+### Role-play Setup (Extra Practice)
 
 You're working at a metalworking company. A client requests urgent repairs with a specific deadline. However, your company is already handling another urgent job, making it difficult to meet the client's deadline.
 
 ---
 
-### The Dialogue
+### A Similar Conversation
 
 **Okyakusama / Client**
 

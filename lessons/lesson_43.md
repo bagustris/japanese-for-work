@@ -27,7 +27,9 @@ You're working at a real estate company. A client calls after a property viewing
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### The Client's Call
 

@@ -62,10 +62,10 @@ This repository contains 46 lessons (1-30 and 33-48) covering essential Japanese
 33. [ご迷惑をおかけして申し訳ありません。今後、清掃のルールを徹底させます。](lessons/lesson_33.html) - Apologizing and explaining corrective measures  
 34. [お時間はとらせません。至急判断をお願いします。](lessons/lesson_34.html) - Asking for instant guidance
 35. [かわいいと言いますと](lessons/lesson_35.html) - Asking for further information
-36. [できる範囲](lessons/lesson_36.html) - Saying how much you can actually do
-37. [その場では判断できかねる](lessons/lesson_37.html) - Explaining that you can't make a decision on the spot
-38. [私がやっておきますね](lessons/lesson_38.html) - Taking over someone's work without hurting their feelings
-39. [人員の調整](lessons/lesson_39.html) - Explaining the need for a staffing adjustment
+36. [全力でやったとしても、その量は終わらないと思います](lessons/lesson_36.html) - Saying how much you can actually do
+37. [この件は、いったん持ち帰らせていただけますでしょうか](lessons/lesson_37.html) - Explaining that you can't make a decision on the spot
+38. [納期が迫っていますので、今日のところは私に任せてください](lessons/lesson_38.html) - Taking over someone's work without hurting their feelings
+39. [田中さんが体調不良のため、シフトの調整をお願いできませんか](lessons/lesson_39.html) - Explaining the need for a staffing adjustment
 40. [お話中すみません](lessons/lesson_40.html) - Pointing out a senior coworker's mistake
 41. [きょうの仕事も大変でしたね](lessons/lesson_41.html) - Offering words of support for a coworker
 42. [図面に不備があり](lessons/lesson_42.html) - Fielding an urgent request on the phone

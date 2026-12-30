@@ -27,7 +27,9 @@ You're working in design at an architecture firm. A foreman calls from a jobsite
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### The Urgent Call
 

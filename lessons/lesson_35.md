@@ -10,7 +10,7 @@ lesson: 35
 
 **English:** When you say cute, what kind of things are you looking for, specifically?
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a wholesale store dealing in food products. A buyer from a supermarket calls you, saying they want to place an order. However, you don't know what the buyer is requesting.
 
@@ -27,7 +27,9 @@ You're working at a wholesale store dealing in food products. A buyer from a sup
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Opening
 

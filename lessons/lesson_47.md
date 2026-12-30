@@ -24,17 +24,19 @@ lesson: 47
 
 This is a review lesson that revisits important phrases and situations from previous lessons. It features two different workplace scenarios demonstrating key business Japanese expressions.
 
+*The two conversations below are not the ones in the recording above.*
+
 ---
 
-## SCENARIO 1: Speaking briefly to a busy superior
+## Extra Practice 1: Speaking briefly to a busy superior
 
-### Role-play Setup
+### Role-play Setup (Extra Practice)
 
 You're working at a metalworking company. Your boss is very busy, but you need to get his approval on a document. You need to explain the situation concisely.
 
 ---
 
-### The Dialogue
+### A Similar Conversation
 
 **Student**
 
@@ -106,15 +108,15 @@ Thank you very much.
 
 ---
 
-## SCENARIO 2: Checking a new employee's understanding
+## Extra Practice 2: Checking a new employee's understanding
 
-### Role-play Setup
+### Role-play Setup (Extra Practice)
 
 You're working at a nursing care facility. You've just explained a task to a new employee. You want to make sure they understood correctly.
 
 ---
 
-### The Dialogue
+### A Similar Conversation
 
 **Student**
 

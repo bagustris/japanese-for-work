@@ -16,7 +16,7 @@ The lesson files have **two different formatting styles** due to their different
 - **Third line:** `**English:** [English description]`
 - **Content structure:** More comprehensive with clear sections
   - Role-play Setup
-  - Full Script & Explanation
+  - Full Script & Explanation (Lessons 35-48: "Extra Practice: A Similar Conversation", because it is not the recorded conversation; the setup heading says so too, except in 40-44, where the setup fits both)
   - KEY PHRASE section
   - Vocabulary
   - Cultural Notes

@@ -27,7 +27,9 @@ You're working in airport operations, going over the daily schedule with your su
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### The Meeting
 

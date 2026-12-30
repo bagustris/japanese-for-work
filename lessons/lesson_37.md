@@ -10,7 +10,7 @@ lesson: 37
 
 **English:** Could I take this matter back with me for now? 
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a renovation company. A client is asking you about the cost of repairs for water damage and wants an answer right away. However, you don't have the authority to decide on your own.
 
@@ -27,7 +27,9 @@ You're working at a renovation company. A client is asking you about the cost of
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Opening - The Client's Request
 

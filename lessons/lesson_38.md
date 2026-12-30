@@ -10,7 +10,7 @@ lesson: 38
 
 **English:** The deadline is approaching, so please leave it to me for today.
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a paper manufacturer. Your coworker is in charge of preparing for today's client visit, but they're not feeling well. You want to take over their work so they can rest.
 
@@ -27,7 +27,9 @@ You're working at a paper manufacturer. Your coworker is in charge of preparing 
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Morning Greeting
 

@@ -53,7 +53,7 @@ Comprehensive review of key phrases and patterns from the entire series.
 Each lesson follows a comprehensive structure:
 
 1. **Role-play Setup** - Real workplace scenario context
-2. **Full Script** - Complete dialogue with Japanese, romanization, and English
+2. **Full Script** - Complete dialogue with Japanese, romanization, and English (Lessons 35-48: a similar conversation for extra practice, not the recording)
 3. **Key Phrase** - Main expression highlighted and explained
 4. **Vocabulary** - Important words with definitions and examples
 5. **Cultural Notes** - Japanese workplace customs and etiquette
@@ -155,7 +155,9 @@ Begin your journey: [View All Lessons](index.md) | [Start with Lesson 1](lessons
 
 Each lesson shows the skit's conversation as text (transcribed from `conversation/*.pdf`, stored in
 `_data/transcripts/skitNN.json`). While the lesson audio plays, the word being spoken is highlighted;
-click a word or line to jump to it.
+click a word or line to jump to it. The two buttons above the transcript slow the audio to 0.75× and
+repeat the current line. Lesson 41 has no PDF; its text is the script on the
+[NHK page](https://www3.nhk.or.jp/nhkworld/en/tv/easyjapaneseforwork/skit41.html).
 
 ```bash
 python3 -m venv .venv                  # needs python3-venv; pip must be available in it

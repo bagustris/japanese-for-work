@@ -10,7 +10,7 @@ lesson: 45
 
 **English:** I'm sorry, I didn't understand. Could you explain another way?  
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a metalworking company. In a meeting, your factory manager uses many difficult business terms. You don't understand them, so you need to ask for clarification.
 
@@ -27,7 +27,9 @@ You're working at a metalworking company. In a meeting, your factory manager use
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### The Meeting
 

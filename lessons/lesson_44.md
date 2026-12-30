@@ -27,7 +27,9 @@ You're working at a metalworking company. You want to request a day off next mon
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Noticing the Superior's Difficulty
 

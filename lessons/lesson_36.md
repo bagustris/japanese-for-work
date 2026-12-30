@@ -10,7 +10,7 @@ lesson: 36
 
 **English:** Even if I do my best, I don't think that amount will be finished. 
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working at a shipping company. You've received a shipment of five crates, and your supervisor asks you to carry all of them. But it seems too heavy for you to manage alone.
 
@@ -27,7 +27,9 @@ You're working at a shipping company. You've received a shipment of five crates,
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Opening
 

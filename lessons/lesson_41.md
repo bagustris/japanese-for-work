@@ -27,7 +27,9 @@ You're working at a paper products company. Your coworker, Tanaka-san, has been 
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Observing the Situation
 

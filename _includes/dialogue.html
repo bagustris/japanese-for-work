@@ -1,9 +1,19 @@
 {%- assign d = site.data.dialogue[include.skit] -%}
 {%- if d -%}
 <div class="dialogue" data-skit="{{ include.skit }}">
+{%- if d.partial -%}
+<p class="dl dl-note"><span class="speaker"></span><span class="jp">Only the key phrase is shown here. The rest of this recording has not been transcribed yet.</span></p>
+{%- endif -%}
 {%- for l in d.lines -%}
-<p class="dl{% if l.key %} dl-key{% endif %}{% if l.speaker == "" %} dl-note{% endif %}"{% if l.start %} data-start="{{ l.start }}" tabindex="0" role="button"{% endif %}><span class="speaker">{{ l.speaker | escape }}</span><span class="jp">{% for c in l.chunks %}{% if c[1] %}<span class="w" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] | escape }}</span>{% else %}{{ c[0] | escape }}{% endif %}{% endfor %}</span></p>
-{%- endfor -%}
+{%- comment -%} Only the part of the line that is the key phrase gets class "k": characters from..to of the line. {%- endcomment -%}
+{%- assign from = -1 -%}{%- assign to = -1 -%}{%- assign pos = 0 -%}
+{%- if l.key -%}
+{%- assign text = "" -%}{%- for c in l.chunks -%}{%- assign text = text | append: c[0] -%}{%- endfor -%}
+{%- assign before = text | split: l.key | first -%}
+{%- assign from = before | size -%}{%- assign to = l.key | size | plus: from -%}
+{%- endif -%}
+<p class="dl{% if l.speaker == "" %} dl-note{% endif %}"{% if l.start %} data-start="{{ l.start }}" tabindex="0" role="button"{% endif %}><span class="speaker">{{ l.speaker | escape }}</span> <span class="jp">{% for c in l.chunks %}{% assign end = c[0] | size | plus: pos %}{% assign key = false %}{% if pos >= from and end <= to %}{% assign key = true %}{% endif %}{% if c[1] %}<span class="w{% if key %} k{% endif %}" data-s="{{ c[1] }}" data-e="{{ c[2] }}">{{ c[0] | escape }}</span>{% elsif key %}<span class="k">{{ c[0] | escape }}</span>{% else %}{{ c[0] | escape }}{% endif %}{% assign pos = end %}{% endfor %}</span></p>
+{% endfor -%}
 </div>
 {%- else -%}
 <iframe src="{{ include.pdf | relative_url }}" width="100%" height="520" class="transcript-pdf"></iframe>

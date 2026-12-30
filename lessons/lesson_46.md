@@ -11,7 +11,7 @@ lesson: 46
 
 **English:** In the case of your car, I think that repair is also necessary.
 
-## Role-play Setup
+## Role-play Setup (Extra Practice)
 
 You're working as an auto mechanic. While inspecting a customer's car for the requested repair, you discover the brake pads are worn and need replacement. You need to recommend this additional repair to the customer.
 
@@ -28,7 +28,9 @@ You're working as an auto mechanic. While inspecting a customer's car for the re
 
 ---
 
-## Full Script & Explanation
+## Extra Practice: A Similar Conversation
+
+*This conversation is not the one in the recording above.*
 
 ### Greeting the Customer
 

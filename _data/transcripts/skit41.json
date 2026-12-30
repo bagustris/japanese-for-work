@@ -1,69 +1,15 @@
-{
-"lines": [
-{
-"speaker": "Jooshi",
-"text": "田中さん、腰が痛そうだね。",
-"unconfirmed": true
-},
-{
-"speaker": "Dooryoo",
-"text": "あ、はい。でも、大丈夫です。",
-"unconfirmed": true
-},
-{
-"speaker": "Jooshi",
-"text": "そう。無理しないでね。",
-"unconfirmed": true
-},
-{
-"speaker": "Dooryoo",
-"text": "はい、ありがとうございます。",
-"unconfirmed": true
-},
-{
-"speaker": "Jooshi",
-"text": "ワンさん、田中さんのことなんだけど、どうも腰が痛いらしいんだよね。",
-"unconfirmed": true
-},
-{
-"speaker": "Student",
-"text": "そうなんですか。",
-"unconfirmed": true
-},
-{
-"speaker": "Jooshi",
-"text": "でも、みんなに迷惑をかけたくないみたいで。",
-"unconfirmed": true
-},
-{
-"speaker": "Jooshi",
-"text": "ワンさんから、あまり無理しないように、言ってあげてくれないかな。",
-"unconfirmed": true
-},
-{
-"speaker": "Student",
-"text": "はい、分かりました。",
-"unconfirmed": true
-},
-{
-"speaker": "Student",
-"text": "田中さん、お疲れ様でした。",
-"unconfirmed": true
-},
-{
-"speaker": "Dooryoo",
-"text": "あ、お疲れ様です。",
-"unconfirmed": true
-},
-{
-"speaker": "Student",
-"text": "きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。",
-"key": "きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。"
-},
-{
-"speaker": "Dooryoo",
-"text": "そうですね。ありがとうございます。",
-"unconfirmed": true
-}
-]
-}
+{"lines":[
+{"speaker":"Jooshi","text":"あー、チャンさん。お疲れさま。"},
+{"speaker":"Student","text":"お疲れさまです。"},
+{"speaker":"Jooshi","text":"今、田中さんがなんか汗をかいて出て行ったけど、どこか悪いのかな。"},
+{"speaker":"Student","text":"腰が痛そうでした。"},
+{"speaker":"Jooshi","text":"そうか、腰痛か。どうも朝から調子が悪そうだったんだよね。無理するなとは言ったんだけど、途中で帰らず頑張ってくれてさ。田中さんって、そういうところあるよね。"},
+{"speaker":"Student","text":"そうですね。"},
+{"speaker":"Jooshi","text":"会社に迷惑かけないよう頑張ってくれたけど、チャンさんからも、体を大事にするように声をかけてあげてよ。"},
+{"speaker":"Student","text":"分かりました。"},
+{"speaker":"Jooshi","text":"じゃ、お先に失礼します。"},
+{"speaker":"Student","text":"お疲れさまでした。"},
+{"speaker":"Dooryoo","text":"痛たたた…。でも明日も仕事、頑張らなくっちゃ。"},
+{"speaker":"Student","text":"田中さん、きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。","key":"きょうの仕事も大変でしたね。お互い、無理はしないように気をつけましょう。"},
+{"speaker":"Dooryoo","text":"お気づかい、ありがとうございます。"}
+]}

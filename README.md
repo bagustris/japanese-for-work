@@ -156,7 +156,8 @@ Begin your journey: [View All Lessons](index.md) | [Start with Lesson 1](lessons
 Each lesson shows the skit's conversation as text (transcribed from `conversation/*.pdf`, stored in
 `_data/transcripts/skitNN.json`). While the lesson audio plays, the word being spoken is highlighted;
 click a word or line to jump to it. The two buttons above the transcript slow the audio to 0.75× and
-repeat the current line.
+repeat the current line. Lesson 41 has no PDF; its text is the script on the
+[NHK page](https://www3.nhk.or.jp/nhkworld/en/tv/easyjapaneseforwork/skit41.html).
 
 ```bash
 python3 -m venv .venv                  # needs python3-venv; pip must be available in it
@@ -167,6 +168,4 @@ bash tools/fetch_align_model.sh        # Japanese hiragana CTC model -> work/mod
 ```
 
 Re-run after editing a transcript (`--check` lists stale skits, `--skit 07 --force` redoes one).
-Lines marked `"unconfirmed": true` in a transcript do not match the recording and are not shown
-(lesson 41); after correcting the text, remove the mark and re-run.
 Rendering: `_includes/dialogue.html` + `assets/js/dialogue.js`. Never hand-edit `_data/dialogue/`.

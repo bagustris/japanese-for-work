@@ -11,9 +11,6 @@ Writes _data/dialogue/skitNN.json, which _includes/dialogue.html renders:
 One entry per transcript line; each chunk is a highlight unit (a content word with its
 particles/auxiliaries glued on) or an unaligned/punctuation gap (start/end null). Times are
 seconds into the original mp3 (it is decoded and resampled here; the served file is untouched).
-Transcript lines marked "unconfirmed": true (known not to match the audio) are aligned, so that the
-confirmed lines keep their place, but left out of the output, which then has "partial": true so the
-page says so. Correct the text and remove the mark to show them.
 Existing files are kept unless --force or stale (the transcript text changed). --check only
 lists stale/missing skits (no model needed; exit status 1 if any).
 """
@@ -190,8 +187,6 @@ def main():
     for f in files:
         skit = f.stem[4:]
         lines = json.loads(f.read_text(encoding="utf-8"))["lines"]
-        shown = [ln for ln in lines if not ln.get("unconfirmed")]
-        partial = len(shown) < len(lines)
         out = OUT / f"skit{skit}.json"
         per_line = [units(ln["text"]) for ln in lines]
         state = None
@@ -199,12 +194,10 @@ def main():
             state = "missing"
         else:
             try:
-                old = json.loads(out.read_text(encoding="utf-8"))
-                if [("".join(c[0] for c in r["chunks"]), r["speaker"], r.get("key")) for r in old["lines"]] != [(l["text"], l["speaker"], l.get("key") or None) for l in shown]:
+                old = json.loads(out.read_text(encoding="utf-8"))["lines"]
+                if [("".join(c[0] for c in r["chunks"]), r["speaker"], r.get("key")) for r in old] != [(l["text"], l["speaker"], l.get("key") or None) for l in lines]:
                     state = "stale"
-                elif bool(old.get("partial")) != partial:
-                    state = "stale"
-                elif old.get("mp3_sha1") != mp3_sha1(ROOT / "mp3" / f"skit{skit}.mp3"):
+                elif json.loads(out.read_text(encoding="utf-8")).get("mp3_sha1") != mp3_sha1(ROOT / "mp3" / f"skit{skit}.mp3"):
                     state = "stale"  # the audio was replaced: old timings no longer fit
             except (ValueError, KeyError, TypeError):
                 state = "stale"
@@ -231,15 +224,11 @@ def main():
             failed += 1
             continue  # a stale output was already removed above
         rows, miss = build(lines, per_line, res)
-        rows = [row for ln, row in zip(lines, rows) if not ln.get("unconfirmed")]
         total += len(flat)
         bad += miss
         OUT.mkdir(parents=True, exist_ok=True)
         tmp = out.with_suffix(".tmp")
-        head = {"unaligned": miss, "mp3_sha1": mp3_sha1(mp3)}
-        if partial:
-            head["partial"] = True
-        tmp.write_text(json.dumps({**head, "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        tmp.write_text(json.dumps({"unaligned": miss, "mp3_sha1": mp3_sha1(mp3), "lines": rows}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         tmp.replace(out)
         print(f"skit{skit}: {len(flat)} units, {miss} unaligned", flush=True)
     if a.check:

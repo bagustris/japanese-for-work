@@ -1,9 +1,6 @@
 {%- assign d = site.data.dialogue[include.skit] -%}
 {%- if d -%}
 <div class="dialogue" data-skit="{{ include.skit }}">
-{%- if d.partial -%}
-<p class="dl dl-note"><span class="speaker"></span><span class="jp">Only the key phrase is shown here. The rest of this recording has not been transcribed yet.</span></p>
-{%- endif -%}
 {%- for l in d.lines -%}
 {%- comment -%} Only the part of the line that is the key phrase gets class "k": characters from..to of the line. {%- endcomment -%}
 {%- assign from = -1 -%}{%- assign to = -1 -%}{%- assign pos = 0 -%}
